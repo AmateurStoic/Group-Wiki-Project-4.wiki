@@ -1,0 +1,1 @@
+Set Theory was first discovered in Mathematics during the 1800s, more specifically in-between the years of 1873 to 1897 by mainly the works of Georg Cantor and Richard Dedekind. 
