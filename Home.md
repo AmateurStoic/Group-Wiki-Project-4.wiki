@@ -1,6 +1,9 @@
 **Figure 1**
+
 _The Concert_
+
 ![the-concert-oil-on-canvas-nicolas-tournier](https://user-images.githubusercontent.com/114944545/197197883-c1178245-3407-4353-a04c-74329d966c16.jpg)
+
 _Note._ Oil on canvas by Nicolas Tournier, 1630, CMBV (https://cmbv.fr/en/introducing-baroque/french-baroque-music)
 
 # Mathematics in the Music of the 17th and 18th Centuries
