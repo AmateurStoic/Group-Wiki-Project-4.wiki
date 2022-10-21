@@ -16,4 +16,8 @@ _Note._ Major and minor music scales shown in sheet music written by Johann Seba
 
 # The Math Behind the Musical Scales
 
+
+
+# References
+
 I am going to talk about the mathematics of the major and minor scales in music - specifically Baroque music of the 17th century. This entry may also feature works of Johann Sebastian Bach and Ludwig von Beethoven.
