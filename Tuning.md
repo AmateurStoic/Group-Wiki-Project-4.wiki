@@ -30,17 +30,18 @@ For example, the perfect fifth has an interval ratio of 3:2. Take the note A, 44
 # Applications
 
 # References
-The Science of Tuning Musical Instruments - Get-Tuned.com. (2022, October 19). Retrieved October 21, 2022, from<br/>
-https://www.get-tuned.com/tuning_science.php
+1. The Science of Tuning Musical Instruments - Get-Tuned.com. (2022, October 19). Retrieved October 21, 2022, from<br/>
+   https://www.get-tuned.com/tuning_science.php1. 
 
-6.2 Tuning System. (n.d.). Retrieved October 21, 2022, from<br/>
-https://www.earmaster.com/music-theory-online/ch06/chapter-6-2.html
 
-Scales: Just vs Equal Temperament. (n.d.). Retrieved October 21, 2022, from<br/>
-https://pages.mtu.edu/%7Esuits/scales.html
+2. 6.2 Tuning System. (n.d.). Retrieved October 21, 2022, from<br/>
+   https://www.earmaster.com/music-theory-online/ch06/chapter-6-2.html
 
-Musical Mathematics: Just Intonation – The Chrysalis Foundation. (n.d.). Retrieved October 21, 2022, from<br/>
-https://www.chrysalis-foundation.org/musical-mathematics-pages/just-intonation/
+3. Scales: Just vs Equal Temperament. (n.d.). Retrieved October 21, 2022, from<br/>
+   https://pages.mtu.edu/%7Esuits/scales.html
 
-EDO vs ET - Xenharmonic Wiki. (n.d.). Retrieved October 21, 2022, from<br/>
-https://en.xen.wiki/w/EDO_vs_ET
+4. Musical Mathematics: Just Intonation – The Chrysalis Foundation. (n.d.). Retrieved October 21, 2022, from<br/>
+   https://www.chrysalis-foundation.org/musical-mathematics-pages/just-intonation/
+
+5. EDO vs ET - Xenharmonic Wiki. (n.d.). Retrieved October 21, 2022, from<br/>
+   https://en.xen.wiki/w/EDO_vs_ET
