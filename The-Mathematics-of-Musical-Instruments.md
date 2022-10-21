@@ -1,0 +1,3 @@
+Music would not be possible if it were not for the instruments from which the sounds come from. Musical instruments have been dated back to prehistoric times, the most common type of instrument being wind instruments such as predecessors of the flute. Every country has a distinguishing instrument that often differentiates the music of the area from others.
+
+ In India, the sitar is a stringed instrument consisting of 18 to 21 strings. Its complex shape and unique tone set it apart from other stringed instruments such as the guitar. The Teponaztli spit drum of Central America was used by the Aztec civilization  
