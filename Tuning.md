@@ -14,7 +14,7 @@ Each of the powers represents a different movement between intervals and octaves
 ### Pythagorean
 This style of tuning is named after the mathematician and philosopher, Pythagoras. Believing that numbers are the ruling principle of the world and that harmonies were expressions of the universe's mathematical laws, he created his system of perfect octave relationships. In particular, the Pythagorean system is based on the use of pure fifths and pure fourths. Pure intervals are ones that are found within harmonic series, with simple ratio frequencies; for instance. Using pure fifths, a frequency ratio of 3:2, and assuming perfect octaves, one can continuously fill intervals to create a chromatic scale.
 
-An issue arises in the Pythagorean system when looking at that previous statement. A series comprised of pure fifths can never reach a pure octave, moving higher in the scale. A series of perfect fifths would give: C, G, D, A, E, B, F#, C#, G#, D#, A#, E#, and B#[[2]](https://www.earmaster.com/music-theory-online/ch06/chapter-6-2.html). As seen in [equal temperament tuning](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/Tuning/_edit#equal-temperament-tuning), to reach the pure octave, the final note in this series would need to be C; however, this falls just short with B#. In order to alleviate this issue, Pythagorean pure fifths use eleven pure fifths with a smaller fifth.
+An issue arises in the Pythagorean system when looking at that previous statement. A series comprised of pure fifths can never reach a pure octave, moving higher in the scale. A series of perfect fifths would give: C, G, D, A, E, B, F#, C#, G#, D#, A#, E#, and B#[[2]](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/Tuning/_edit#2-62-tuning-system-nd-retrieved-october-21-2022-from). As seen in [equal temperament tuning](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/Tuning/_edit#equal-temperament-tuning), to reach the pure octave, the final note in this series would need to be C; however, this falls just short with B#. In order to alleviate this issue, Pythagorean pure fifths use eleven pure fifths with a smaller fifth.
 
 
 ## Equal Temperament Tuning
@@ -30,18 +30,18 @@ For example, the perfect fifth has an interval ratio of 3:2. Take the note A, 44
 # Applications
 
 # References
-1. The Science of Tuning Musical Instruments - Get-Tuned.com. (2022, October 19). Retrieved October 21, 2022, from<br/>
+##### 1. The Science of Tuning Musical Instruments - Get-Tuned.com. (2022, October 19). Retrieved October 21, 2022, from<br/>
    https://www.get-tuned.com/tuning_science.php1. 
 
 
-2. 6.2 Tuning System. (n.d.). Retrieved October 21, 2022, from<br/>
+##### 2. 6.2 Tuning System. (n.d.). Retrieved October 21, 2022, from<br/>
    https://www.earmaster.com/music-theory-online/ch06/chapter-6-2.html
 
-3. Scales: Just vs Equal Temperament. (n.d.). Retrieved October 21, 2022, from<br/>
+##### 3. Scales: Just vs Equal Temperament. (n.d.). Retrieved October 21, 2022, from<br/>
    https://pages.mtu.edu/%7Esuits/scales.html
 
-4. Musical Mathematics: Just Intonation – The Chrysalis Foundation. (n.d.). Retrieved October 21, 2022, from<br/>
+##### 4. Musical Mathematics: Just Intonation – The Chrysalis Foundation. (n.d.). Retrieved October 21, 2022, from<br/>
    https://www.chrysalis-foundation.org/musical-mathematics-pages/just-intonation/
 
-5. EDO vs ET - Xenharmonic Wiki. (n.d.). Retrieved October 21, 2022, from<br/>
+##### 5. EDO vs ET - Xenharmonic Wiki. (n.d.). Retrieved October 21, 2022, from<br/>
    https://en.xen.wiki/w/EDO_vs_ET
