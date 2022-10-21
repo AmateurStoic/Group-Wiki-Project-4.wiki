@@ -1,7 +1,9 @@
 **Figure 2**
+
 _Menuet_
 
 ![](https://andrewlawrenceking.files.wordpress.com/2020/06/anna-magdalena-bach-minuet.png)
+
 _Note._ Major and minor music scales shown in sheet music written by Johann Sebastian Bach, c. 1725, Andrew Lawrence-King (https://andrewlawrenceking.com/2020/06/02/vraie-mouvement-introduction-to-french-baroque-dance-music/)
  
 # Music as Sound
