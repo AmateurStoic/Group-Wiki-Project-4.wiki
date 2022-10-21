@@ -28,3 +28,14 @@ Harmonic tuning is based on using octaves to achieve desirable tones between ton
 For example, the perfect fifth has an interval ratio of 3:2. Take the note A, 440Hz. The next note in the series would be E, at 660Hz.
 
 # Applications
+
+# References
+https://www.get-tuned.com/tuning_science.php
+
+https://www.earmaster.com/music-theory-online/ch06/chapter-6-2.html
+
+https://pages.mtu.edu/~suits/scales.html
+
+https://www.chrysalis-foundation.org/musical-mathematics-pages/just-intonation/
+
+https://en.xen.wiki/w/EDO_vs_ET
