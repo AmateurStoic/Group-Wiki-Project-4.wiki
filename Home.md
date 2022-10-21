@@ -6,4 +6,6 @@ Citation Needed
 
 Welcome to the Group-Wiki-Project-4 wiki!
 
-Mathematics and music of 17th- and 18th-century Europe are broad topics. During this time, 
+Mathematics and music of 17th- and 18th-century Europe are broad topics. During this time, George Frederic Handel and Johann Sebastian Bach were composing the most notable works of the Baroque era, while Sir Isaac Newton and the Bernoulli brothers were tackling age-old mathematical challenges that would forever change the practice of science. The following pages highlight a few concepts embodied by the Age of Enlightenment.
+
+
