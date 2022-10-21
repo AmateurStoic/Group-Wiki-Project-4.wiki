@@ -6,6 +6,5 @@ Music would not be possible if it were not for the instruments from which the so
 The vibrations cause the phenomenon known as sound waves, which is the physical sound resonating from the instruments. Sound waves are mechanical longitudinal waves, or compressed waves which is altered by the amount of pressure applied.
 ## Instruments if the 17th Century
 Perhaps the most recognized instruments of the 17th century were the harp and lute.   
-
-##References
+## References
 The Physics of Music and Musical Instruments. Docslib. (n.d.). Retrieved October 21, 2022, from https://docslib.org/doc/4670468/the-physics-of-music-and-musical-instruments#pf1b  
