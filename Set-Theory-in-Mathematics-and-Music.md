@@ -7,3 +7,6 @@ We can relate music to set theory by classifying the sets that make up genres of
 While set theory was discovered in the 19th century, music theory has been around as early as notorious mathematician Pythagoras, who looked at the science behind music and the beginnings of scales, in 600 BC. An example of a "set" in music is octaves and scales. 
 
 
+My sources (will make better later): https://plato.stanford.edu/entries/settheory-early/ , https://plato.stanford.edu/entries/set-theory/#:~:text=Set%20theory%2C%20as%20a%20separate,counted%20using%20the%20natural%20numbers.
+
+
