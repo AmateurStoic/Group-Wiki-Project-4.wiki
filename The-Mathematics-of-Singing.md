@@ -1,8 +1,10 @@
 The Baroque period is known as the "richest and most diverse periods in music history" (ref). Along with the musical advances previously mentioned, a new _form_ of music came about known as [opera](https://www.merriam-webster.com/dictionary/opera). Now whether you wanted to, or not, you have most likely heard opera at least once. And after immediately turning it off, gave very little thought to it. On that account, the following is an overview of all things opera, but more importantly how mathematics has its own appearance in this performance. 
 
-## Opera: The History
-The first opera originated in Italy and was written by 
-# Math related to Opera
+# A Brief History
+The earliest surviving opera is [_Euridice_](https://en.wikipedia.org/wiki/Euridice_(Peri)) by Italian Jacopo Peri in 1600. However, the earliest famous opera is _[Orfeo](https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/monteverdis-lorfeo/)_ written by Claudio Monteverdi in 1607 (ref). 
+## The Voices
+# Math: A Performer
 # References (will make better)
-https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall
+* https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall
+* https://www.operanorth.co.uk/explore-opera/a-brief-history-of-opera/#:~:text=and%20instrumental%20music.-,The%20first%20opera,the%20Duke%20of%20Mantua%27s%20court. 
  
