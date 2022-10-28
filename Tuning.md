@@ -24,12 +24,13 @@ An issue arises in the Pythagorean system when looking at that previous statemen
 Equal temperament tuning is used to create an equal sounding tone throughout its ranges; i.e. instruments like piano and many string instruments. Equal temperament is created by dividing an octave, or other intervals, into an equal ratio between each frequency in the interval.
 
 ### Twelve-Tone Equal Temperament
-The most widely used form of equal temperament is the twelve-tone(12-TET). This is created through the division of an octave into 12 parts, all equal on a logarithmic scale. This has a ratio equal to the 12th root of 2*( $\sqrt[12]{2}$ ≈ 1.05946).  
+The most widely used form of equal temperament is the twelve-tone(12-TET). This is created through the division of an octave into 12 parts, all equal on a logarithmic scale. This has a ratio equal to the 12th root of 2*( $\sqrt[12]{2}$ ≈ 1.05946).
 ![](https://cdn.otterlabs.cc/freq_chart.png)
 
 ### Harmonic
 Harmonic tuning is based on using octaves to achieve desirable tones between tones, on a scale that is 2:1. For instance, say that you have a frequency of A, which is two times the frequency of B, then we would say that A is an octave above B. Other notes that would be considered "in tune" are found by applying a simple frequency relationship. These simple relationships are formed by creating a constant ratio between the frequencies, and create what is called a "harmonic series". The frequency of any particular note is of less importance than the relative frequency difference between each successive note in a series; the interval.
-For example, the perfect fifth has an interval ratio of 3:2. Take the note A, 440Hz. The next note in the series would be E, at 660Hz.
+For example, the perfect fifth has an interval ratio of 3:2. Take the note A, 440Hz. The next note in the series would be E, at 660Hz.  
+![](http://www.early-music.info/octaves_tuning/tuning/HarmonicSeriesC.gif)
 
 # Applications
 
