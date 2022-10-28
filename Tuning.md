@@ -38,7 +38,7 @@ For example, the perfect fifth has an interval ratio of 3:2. Take the note A, 44
 ![](http://www.early-music.info/octaves_tuning/tuning/HarmonicSeriesC.gif)  
 Note. Harmonic Series on C (http://www.early-music.info/octaves_tuning/tuning/tuning.htm)
 
-# Applications
+# Applications in the Music of the 17th and 18th Centuries
 _[To avoid parallel, or the sense of, this shall be updated once there is more information on the other pages.]_
 
 # References
