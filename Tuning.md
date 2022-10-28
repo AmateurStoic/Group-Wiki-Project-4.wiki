@@ -39,6 +39,7 @@ For example, the perfect fifth has an interval ratio of 3:2. Take the note A, 44
 Note. Harmonic Series on C (http://www.early-music.info/octaves_tuning/tuning/tuning.htm)
 
 # Applications
+_[To avoid parallel, or the sense of, this shall be updated once there is more information on the other pages.]_
 
 # References
 ##### 1. The Science of Tuning Musical Instruments - Get-Tuned.com. (2022, October 19). Retrieved October 21, 2022, from<br/>
