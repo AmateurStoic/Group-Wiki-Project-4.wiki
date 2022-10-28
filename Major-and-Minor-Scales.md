@@ -25,8 +25,8 @@ Sound – specifically music – is created by a vibration from a string, a drum
 
 
 ### References
-https://borisreitman.medium.com/the-nature-of-musical-sound-39bf974e63b1
+Reitman, B. (2021, May 12). _The mathematical nature of musical scales_. Cantor's Paradise. https://borisreitman.medium.com/the-nature-of-musical-sound-39bf974e63b1
 
-https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall
+Vox-Pop Music Institute. (2021, June 6). _Music and maths: relationship_. Vox-Pop. https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall
 
-https://math.libretexts.org/Courses/College_of_the_Canyons/Math_100%3A_Liberal_Arts_Mathematics_(Saburo_Matsumoto)/07%3A_Mathematics_and_the_Arts/7.03%3A_Musical_Scales  
+Matsumoto, S. (2020, September 12). _Musical Scales_. LibreTexts. https://math.libretexts.org/Courses/College_of_the_Canyons/Math_100%3A_Liberal_Arts_Mathematics_(Saburo_Matsumoto)/07%3A_Mathematics_and_the_Arts/7.03%3A_Musical_Scales  
