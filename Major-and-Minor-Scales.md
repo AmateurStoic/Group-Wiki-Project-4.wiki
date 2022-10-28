@@ -6,18 +6,27 @@ _Menuet_
 
 _Note._ Major and minor music scales shown in sheet music written by Johann Sebastian Bach, c. 1725, Andrew Lawrence-King (https://andrewlawrenceking.com/2020/06/02/vraie-mouvement-introduction-to-french-baroque-dance-music/)
  
-# Music as Sound
+The major and minor scales used today were formulated during the Baroque era (~1600 – 1750 CE). The myriad of developments in mathematics during the same time were intertwined with musical composition. (Vox-Pop, 2021)
 
 
 
-# The Physics of Music
+
+### Music as Sound
+Sound – specifically music – is created by a vibration from a string, a drum face, a chime, or even a reed. This vibration causes the surrounding air to move, making a wave that travels to the ear. The frequency of the wave as it contacts the eardrum determines the perception of pitch. (Reitman, 2021) Strings are a good example to use for the nature of vibration and pitch – which result from variability in length, thickness, and tension. The up and down motion – or oscillation – of the strings is measured in cycles per second (cps) or Hertz (Hz). (Matsumoto, 2020)
 
 
 
-# The Math Behind the Musical Scales
+### The Physics of Music
 
 
 
-# References
+### The Math Behind the Musical Scales
 
-I am going to talk about the mathematics of the major and minor scales in music - specifically Baroque music of the 17th century. This entry may also feature works of Johann Sebastian Bach and Ludwig von Beethoven.
+
+
+### References
+https://borisreitman.medium.com/the-nature-of-musical-sound-39bf974e63b1
+
+https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall
+
+https://math.libretexts.org/Courses/College_of_the_Canyons/Math_100%3A_Liberal_Arts_Mathematics_(Saburo_Matsumoto)/07%3A_Mathematics_and_the_Arts/7.03%3A_Musical_Scales  
