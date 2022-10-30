@@ -10,6 +10,8 @@ _Note:_ Performance of Monteverdi's Orfeo (https://www.planethugill.com/2015/09/
 
 ## What makes an Opera
 There are three main elements that make up an opera: the music, the drama, and the spectacle (ref3). Each element is then further divided into subcategories. In the musical aspect, one of the subcategories is vocal type. In order to match performers to roles, a system was created to categorize voice types. 
+### Soprano
+Sopranos are the highest female singing voice. They usually play the young girl or lead female character (heroine). Most women are sopranos. One of the most famous pieces that shows the soprano voice is [The Queen of the Night aria](https://www.youtube.com/watch?v=YuBeBjqKSGQ) from _The Magic Flute_. 
 
 # Math: A Performer
 # Further Readings
