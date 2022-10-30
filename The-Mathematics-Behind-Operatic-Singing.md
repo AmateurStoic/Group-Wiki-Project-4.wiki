@@ -1,7 +1,7 @@
-Along with the musical advances previously mentioned, a new _form_ of music came about during this time period known as [opera](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#what-is-opera). Without realizing, you have probably heard opera at some point.  It may have been from a movie, the radio, a music course, or even at an opera event itself. On that account, the following is an overview of all things opera, but more importantly how mathematics has its own appearance in this performance.   
+Along with the musical advances previously mentioned, a new _form_ of music came about during this time period known as [opera](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#what-is-opera). Without realizing, you have probably heard opera at some point.  It may have been from a movie, the radio, a music course, or even at an opera event itself. On that account, the following is a quick overview of all things opera, but more importantly how mathematics has its own appearance in this performance.   
    
 # What is Opera
-Opera is a dramatic story told through song that includes instruments and is performed on stage (ref5). It originated in Italy during the 17th century; however, the concept of opera can be traced back to ancient Greek with their creation of plays that included songs and music (ref3). The earliest surviving opera is [_Euridice_](https://en.wikipedia.org/wiki/Euridice_(Peri)) by Italian Jacopo Peri in 1600. The earliest famous opera however, is _[Orfeo](https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/monteverdis-lorfeo/)_ written by Claudio Monteverdi in 1607 (ref2).  
+Opera is a dramatic story told through song that includes instruments and is performed on stage (ref5). It originated in Italy during the 17th century; however, the concept of opera can be traced back to ancient Greek with their plays that included songs and music (ref3). The earliest surviving opera is [_Euridice_](https://en.wikipedia.org/wiki/Euridice_(Peri)) written by Italian Jacopo Peri in 1600. The earliest most known opera however, is _[Orfeo](https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/monteverdis-lorfeo/)_ written by Claudio Monteverdi in 1607 (ref2).  
    
 Figure 3   
 
@@ -9,7 +9,7 @@ Figure 3
 _Note:_ Performance of Monteverdi's Orfeo (https://www.planethugill.com/2015/09/monteverdis-lorfeo-from-jordi-savall.html)
 
 ## What makes an Opera
-There are three main elements that make up an opera: the music, the drama, and the spectacle (ref3). 
+There are three main elements that make up an opera: the music, the drama, and the spectacle (ref3). Each element can then be further divided into subcategories. Our main focus will be in music, particularly the voices and the singing aspect.  
 
 
 
