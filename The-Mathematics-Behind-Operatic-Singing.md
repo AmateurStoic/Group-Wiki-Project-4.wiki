@@ -1,11 +1,13 @@
 Along with the musical advances previously mentioned, a new _form_ of music came about during this time period known as opera. Without realizing, you have probably heard opera at some point.  It may have been from a movie, the radio, a music course, or even at an opera event itself. On that account, the following is an overview of all things opera, but more importantly how mathematics has its own appearance in this performance.   
    
 # What is Opera
-Opera is a dramatic story told through song that includes instruments and is performed on stage (ref5). It originated in Italy during the 17th century; however, the concept of opera can be traced back to ancient Greek with their creation of plays that included songs and music (ref3). The earliest surviving opera is [_Euridice_](https://en.wikipedia.org/wiki/Euridice_(Peri)) by Italian Jacopo Peri in 1600. The earliest famous opera however, is _[Orfeo](https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/monteverdis-lorfeo/)_ written by Claudio Monteverdi in 1607 (ref2). 
+Opera is a dramatic story told through song that includes instruments and is performed on stage (ref5). It originated in Italy during the 17th century; however, the concept of opera can be traced back to ancient Greek with their creation of plays that included songs and music (ref3). The earliest surviving opera is [_Euridice_](https://en.wikipedia.org/wiki/Euridice_(Peri)) by Italian Jacopo Peri in 1600. The earliest famous opera however, is _[Orfeo](https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/monteverdis-lorfeo/)_ written by Claudio Monteverdi in 1607 (ref2).  
+   
+Figure 3 
 
 ![](https://3.bp.blogspot.com/-nLNCWXoDzeQ/VeneNpiOppI/AAAAAAAAPLs/z_0DUskPh3E/s1600/orfeo2.jpg)   
 
-Gilbert Deflo's production of Monteverdi's L'Orfeo at the Liceu in Barcelona, 2022  
+Note: Performance of Monteverdi's Orfeo   
 https://www.planethugill.com/2015/09/monteverdis-lorfeo-from-jordi-savall.html   
 
 ## What makes an Opera
