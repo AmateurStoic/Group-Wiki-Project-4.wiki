@@ -13,12 +13,13 @@ There are three main elements that make up an opera: the music, the drama, and t
 
 
 
-# Math: A Performer
+# Math: A Performer   
+
 # References (will make better)
 * https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall (1)
 * https://www.operanorth.co.uk/explore-opera/a-brief-history-of-opera/#:~:text=and%20instrumental%20music.-,The%20first%20opera,the%20Duke%20of%20Mantua%27s%20court. (2)
 * https://www.atlantaopera.org/opera101/ (3)
 * https://artsphere.org/blog/introduction-to-the-baroque-period-of-classical-music/#:~:text=The%20Baroque%20period%20was%20so,explore%20music%20outside%20of%20religion. (4)
-* https://www.baroque.org/baroque/whatis#top (5)
+5. https://www.baroque.org/baroque/whatis#top (5)
 * https://www.planethugill.com/2015/09/monteverdis-lorfeo-from-jordi-savall.html (pic 1)
  
