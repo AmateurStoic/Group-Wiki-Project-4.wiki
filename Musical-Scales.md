@@ -24,6 +24,14 @@ _Note._ The difference in harmonics and pitch shown by the change in frequency a
 
 
 ### What is a scale?
+The musical scales used in the context of 1600 – 1800 CE have two important characteristics: 
+* They begin and end with two pitches that are an octave apart – the frequency of the first note is half that of the last note.
+* The entire octave is equally divided into twelve steps.
+
+The mathematics of the scales is calculated as follows:
+Let P<sub>0</sub> be the frequency of the first note in a scale. Each half-step movement to the next note requires a fixed ratio increase (represented by _r_ as a decimal percentage).
+
+The second note in the frequency is represented as P<sub>1</sub> = P<sub>0</sub>(1+_r_).
 
 
 
