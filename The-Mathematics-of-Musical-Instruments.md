@@ -30,14 +30,10 @@ Perhaps the most recognized instruments of the 17th century were string instrume
 Mathematically, the frequency of a vibrating string is given by Mersenne's Laws, which help to explain the construction and operation of string instruments. While two string instruments may play the same note, their tones or harmonies will be different. The frequency of the note played is a result of the vibrations of the string when plucked. Frequency is a function of a string's length and tension, as well as its diameter and density.The frequency is directly proportional to the tension of the string, and inversely proportional to the diameter, density, and length of the string. 
  
 ## References
-The Physics of Music and Musical Instruments. Docslib. (n.d.). Retrieved October 21, 2022, from https://docslib.org/doc/4670468/the-physics-of-music-and- 
-
-***
+The Physics of Music and Musical Instruments. Docslib. (n.d.). Retrieved October 21, 2022, from https://docslib.org/doc/4670468/the-physics-of-music-and-
 musical-instruments#pf1b  
 
 Hohle Fels. University of Tübingen. (2021, April 20). Retrieved October 25, 2022, from https://uni-tuebingen.de/en/faculties/faculty-of-science/departments/geosciences/work-groups-contacts/prehistory-and-archaeological-sciences/ina/early-prehistory-quaternary-ecology/research/excavations/germany/hohle-fels/ 
-
-***
 
 Sitar instrument classical music- overview, facts and types: Music. Podium School. (2022, April 4). Retrieved October 30, 2022, from https://learn.podium.school/music/sitar-instrument/ 
 
