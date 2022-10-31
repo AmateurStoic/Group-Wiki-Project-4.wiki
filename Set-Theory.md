@@ -29,7 +29,7 @@ Inversion is the rearrangement of the top-to-bottom elements in an interval, a c
 
 ![](https://musictheory.pugetsound.edu/mt21c/images/unit2/motive-inversion-example-invention1.svg)
 
-_Note._ Inversion, Melodic inversion in Invention No. 1 in C Major by J.S. Bach
+_Note._ Inversion, Melodic inversion in Invention No. 1 in C Major by J.S. Bach (https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html)
 
 #  The relation of Set Theory between Mathematics and Music
 
