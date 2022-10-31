@@ -32,7 +32,7 @@ Baritones are the middle male singing voice. Depending on the type of opera (com
 The bass is the lowest male singing voice. Depending on the type of opera (comedic, serious, or tragic), they usually play roles that suggest wisdom, or an old character. An example is seen [in this moment](https://www.youtube.com/watch?v=59oN4UdwOxU) from Verdi's _Don Carlo_.    
 
 # Math: A Performer
-* Bernoulli effect 
+
 # Further Readings
 
 # References (will make better)
