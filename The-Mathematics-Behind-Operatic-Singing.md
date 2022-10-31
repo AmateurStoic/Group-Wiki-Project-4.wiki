@@ -40,17 +40,24 @@ Figure 4
 _Note_. Anatomical comparison of the phonation process with the Bernoulli effect (https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.)
 ## The Bernoulli Effect
 The Bernoulli principle is one of [Daniel Bernoulli](https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/)'s greatest works where he considered the basic properties of fluid flow, pressure, density and velocity (ref 9). Essentially what his principle says is that, "when a fluid (air, water, anything that flows) flows through a pipe, and is forced through a narrower section, the pressure decreases while the velocity increases" (ref 10).    
-This concept may seem counterintuitive, since we would like to think that more pressure means more velocity.    
+This concept may seem counterintuitive, since we would like to think that more pressure means more velocity. Referring to the glottis (space between the vocal folds) as analogous to a "highway", and as the molecules of air analogous to a car allows for a better understanding of this concept. If all of the lanes except for one are blocked off, then the cars will move much slower. Once they pass the blockage, the cars will go at a higher velocity. In singing, the greater the distance reached by the air molecules represents a higher note. The velocity is the rate of vibrations of the vocal folds and thus the pressure decreases.      
     
 Figure 5    
 
 ![image](https://user-images.githubusercontent.com/115031656/198926604-2f7adbdc-d756-43c6-b601-c1d96362cb65.png)    
-_Note_. Analogous comparison of the Bernoulli effect with a highway. (https://www.phonetik.uni-muenchen.de/~hoole/kurse/handouts_phys1/pk_bernoulli_text.pdf)
+_Note_. Analogous comparison of the Bernoulli effect with a highway (https://www.phonetik.uni-muenchen.de/~hoole/kurse/handouts_phys1/pk_bernoulli_text.pdf)    
+     
+    
+Figure 6    
+    
+![image](https://user-images.githubusercontent.com/115031656/198932347-928cd12c-e971-45c0-a1da-a9f28fc02bb8.png)    
 
-# Further Readings
+_Note_. Bernoulli equation (http://hyperphysics.phy-astr.gsu.edu/hbase/pber.html#beq)
 
-# References (will make better)
-* https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall (1)
+
+
+# References
+* https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall (1) 
 * https://www.operanorth.co.uk/explore-opera/a-brief-history-of-opera/#:~:text=and%20instrumental%20music.-,The%20first%20opera,the%20Duke%20of%20Mantua%27s%20court. (2)
 * https://www.atlantaopera.org/opera101/ (3)
 * https://artsphere.org/blog/introduction-to-the-baroque-period-of-classical-music/#:~:text=The%20Baroque%20period%20was%20so,explore%20music%20outside%20of%20religion. (4)
