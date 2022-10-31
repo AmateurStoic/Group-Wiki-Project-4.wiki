@@ -8,11 +8,22 @@ Music would not be possible if it were not for the instruments from which the so
 
  In India, the [Sitar](https://learn.podium.school/music/sitar-instrument/) is a stringed instrument consisting of 18 to 21 strings. Its complex shape and unique tone set it apart from other stringed instruments such as the guitar. The [Teponaztli](https://www.metmuseum.org/art/collection/search/312583) spit drum of Central Mexico was used by the [Aztec](https://www.worldhistory.org/Aztec_Civilization/) civilization for dances and rituals, and even helped with communicating during war. There are thousands of instruments found today, and a commonality that all instruments share is the reliance on the principles of mathematics.
 ## Classification of Instruments
- All instruments can be classified into 4 categories: [Idiophones, Membranophones, Chordophones, and Aerophones](https://www.goshen.edu/academics/music/mary-k-oyer-african-music-archive/instrument-classification/). The difference between the four categories is the method of vibration being utilized within or by the instrument. In idiophones, vibration of the entire instrument gives its sound. Examples of this are the cymbals, the triangle, and maracas. Membranophones are instruments that vibrate a stretched membrane when struck. This is most commonly used to describe drums. Chordophones utilize the vibration of a struck cord or string. This includes instruments such as the violin, harp, and guitar. Aerophones are instruments that use vibration of air to create sounds. Common instruments of this category are flutes, tubas, and saxophones.
-The vibrations cause the phenomenon known as sound waves, which is the physical sound resonating from the instruments. Sound waves are mechanical longitudinal waves, or compressed waves which is altered by the amount of pressure applied.
-## Instruments if the 17th Century
-Perhaps the most recognized instruments of the 17th century were string instruments, most notably the harp. The earliest designs of the harp are traced back to Ancient Egypt near 2500 BC, however, harp-like instruments have been seen throughout the world such as in Ireland, Western Europe and Asia. The shapes of these early harps consisted of few strings on a simple bow-like frame. Today, the harp is easily recognized by its uniquely curved shape consisting of a column, soundboard, and neck of harmonic curvature. The shape and material of the instrument plays a vital role in the way the instrument sounds. 
+ All instruments can be classified into 4 categories: [Idiophones, Membranophones, Chordophones, and Aerophones](https://www.goshen.edu/academics/music/mary-k-oyer-african-music-archive/instrument-classification/). The difference between the four categories is the method of vibration being utilized within or by the instrument.
+### Idiophones
+Idiophones are instruments in which vibration of the entire instrument gives its sound. Examples of this category are the cymbals, the triangle, and maracas. 
+### Membranophones
+Membranophones are instruments that vibrate a stretched membrane when struck. This is most commonly used to describe drums.
 
+### Chordophones
+Chordophones utilize the vibration of a struck cord or string. This includes instruments such as the violin, harp, and guitar. 
+
+### Aerophones
+Aerophones are instruments that use vibration of air to create sounds. Common instruments of this category are flutes, tubas, and saxophones.
+
+The vibrations within the instrument cause the phenomenon known as sound waves, which are the physical sound resonating from the instruments. Sound waves are mechanical longitudinal waves, or compressed waves which are altered by the amount of pressure applied by a force. The energy of the sound distinguishable by the human ear is between 20 to 20,000 Hertz. (Pujol, 2018)
+## Instruments of the 17th Century
+Perhaps the most recognized instruments of the 17th century were string instruments, most notably the harp. The earliest designs of the harp are traced back to Ancient Egypt near 2500 BC, however, harp-like instruments have been seen throughout the world such as in Ireland, Western Europe and Asia. The shapes of these early harps consisted of few strings on a simple bow-like frame. Today, the harp is easily recognized by its uniquely curved shape consisting of a column, soundboard, and neck of harmonic curvature. The shape and material of the instrument plays a vital role in the way the instrument sounds. 
+### Mathematics of the Harp
 Mathematically, the frequency of a vibrating string is given by Mersenne's Laws, which help to explain the construction and operation of string instruments. While two string instruments may play the same note, their tones or harmonies will be different. The frequency of the note played is a result of the vibrations of the string when plucked. Frequency is a function of a string's length and tension, as well as its diameter and density.The frequency is directly proportional to the tension of the string, and inversely proportional to the diameter, density, and length of the string. 
  
 ## References
