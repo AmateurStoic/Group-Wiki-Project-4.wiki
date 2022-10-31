@@ -1,3 +1,7 @@
+**Figure 3**
+![](https://cdn.britannica.com/29/129929-004-45A7A5DD/Georg-Cantor.jpg)
+_Picture of Georg Cantor_
+
 ## Set Theory in Mathematics
 Set theory was first discovered in Mathematics during the 1800s, more specifically in-between the years of 1873 to 1897 by mainly the works of Georg Cantor and Richard Dedekind. <picture of Cantor>
 
