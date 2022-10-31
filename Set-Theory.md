@@ -18,7 +18,13 @@ While set theory was discovered in the 19th century, music theory has been aroun
 ### Transposition
 Transposition is the act of changing the pitches of a musical work, but not altering the relationship between pitches or notes. An example of this is when we hum a song we are listening to. Often, we will hum in a different key the original song is in. 
 
+**Figure 4**
+
+_Move all the notes_ 
+
 ![](https://www.earmaster.com/images/book/m10668/transp3b.png)
+
+_Note._ Transposition (https://www.earmaster.com/music-theory-online/ch06/chapter-6-4.html)
 
 #  The relation of Set Theory between Mathematics and Music
 
