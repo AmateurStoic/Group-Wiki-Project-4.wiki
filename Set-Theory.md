@@ -32,8 +32,14 @@ Inversion is the rearrangement of the top-to-bottom elements in an interval, a c
 _Note._ Inversion, Melodic inversion in Invention No. 1 in C Major by J.S. Bach (https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html)
 
 #  The relation of Set Theory between Mathematics and Music
-We can relate music theory to math set theory by classifying the sets. These sets in music can be almost anything with the same characteristics. A group of notes that make a melody is considered to be a set. Certain types of notes, keys, and tones can make different genres of music such as jazz or country. Rock music for instance uses 12 notes of A through G with additional modifications including sharps and flats. These notes can be duplicated either in higher or lower registers using the same names. Popular music can use any chords, or a set of scales in major or minor of a note, like Coldplay- Viva la Vida that uses F-major -> G-major -> C-major -> A-minor.
+We can relate music theory to math set theory by classifying the sets. These sets in music can be almost anything with the same characteristics. A group of notes that make a melody is considered to be a set. Just like how melodies are a set, inversion and transposition can also be considered sets because they are related by the same characteristic with being an inverse or a transposition of the original musical work. Certain types of notes, keys, and tones can make different genres of music such as jazz or country. Rock music for instance uses 12 notes of A through G with additional modifications including sharps and flats. These notes can be duplicated either in higher or lower registers using the same names. Popular music can use any sets of scales in major or minor of a note. The popular song Viva la Vida by Coldplay uses F-major -> G-major -> C-major -> A-minor in their song.
 
-My sources (will make better later): https://plato.stanford.edu/entries/settheory-early/ , https://plato.stanford.edu/entries/set-theory/#:~:text=Set%20theory%2C%20as%20a%20separate,counted%20using%20the%20natural%20numbers, https://www.britannica.com/art/inversion-music, https://blogs.law.gwu.edu/mcir/2018/12/20/transpose/ , https://davidkulma.com/musictheory/rockpopharmony.
+# References
+1. Ferreirós, J. (2020, June 18). The Early Development of Set Theory. Stanford Encyclopedia of Philosophy. Retrieved October 31, 2022, from https://plato.stanford.edu/entries/settheory-early/ 
+2. Bagaria, J. (2019, February 12). Set Theory. Stanford Encyclopedia of Philosophy. Retrieved October 31, 2022, from https://plato.stanford.edu/entries/set-theory/ 
+3. Chopra, S. (2012, March 6). Inversion. Britannica. Retrieved October 31, 2022, from https://www.britannica.com/art/inversion-music 
+4. Huber, J., &amp; Schwannecke, L. (2018). Transpose. GW Law Blogs: Music Copyright Infringement Resource. Retrieved October 31, 2022, from https://blogs.law.gwu.edu/mcir/2018/12/20/transpose/ 
+5. Kulma, D. (n.d.). Harmony in Rock and Popular Music. David Kulma. Retrieved October 31, 2022, from https://davidkulma.com/musictheory/rockpopharmony 
+
 
 
