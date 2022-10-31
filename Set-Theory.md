@@ -2,7 +2,7 @@
  
 ![](https://cdn.britannica.com/29/129929-004-45A7A5DD/Georg-Cantor.jpg)
 
-_Note._ Photo of Georg Cantor. Photo by courtesy of Martin-Luther-Universität Halle-Wittenberg
+_Note._ Photo of Georg Cantor. Photo by courtesy of Martin-Luther-Universität Halle-Wittenberg (https://www.britannica.com/biography/Georg-Ferdinand-Ludwig-Philipp-Cantor/images-videos)
 
 ## Set Theory in Mathematics
 Set theory was first discovered in Mathematics during the 1800s, more specifically in-between the years of 1873 to 1897 by mainly the works of Georg Cantor and Richard Dedekind.
@@ -37,6 +37,6 @@ We can relate music to set theory by classifying the sets that make up genres of
 An example of a "set" in music is octaves and scales
 
 
-My sources (will make better later): https://plato.stanford.edu/entries/settheory-early/ , https://plato.stanford.edu/entries/set-theory/#:~:text=Set%20theory%2C%20as%20a%20separate,counted%20using%20the%20natural%20numbers.
+My sources (will make better later): https://plato.stanford.edu/entries/settheory-early/ , https://plato.stanford.edu/entries/set-theory/#:~:text=Set%20theory%2C%20as%20a%20separate,counted%20using%20the%20natural%20numbers, https://www.britannica.com/art/inversion-music, https://blogs.law.gwu.edu/mcir/2018/12/20/transpose/
 
 
