@@ -39,3 +39,5 @@ Sitar instrument classical music- overview, facts and types: Music. Podium Schoo
 Drum (Teponaztli) 15th–16th century. Metmuseum.org. (n.d.). Retrieved October 30, 2022, from https://www.metmuseum.org/art/collection/search/312583 
 
 Pujol, R. (2018, June 6). Journey into the world of hearing - specialists. Cochlea. Retrieved October 30, 2022, from http://www.cochlea.org/en/hear/human-auditory-range 
+
+History of the harp - harp history: Harp. Harp.com. (2019, February 25). Retrieved October 31, 2022, from https://www.harp.com/history-of-the-harp/ 
