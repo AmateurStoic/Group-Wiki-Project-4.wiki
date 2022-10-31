@@ -1,3 +1,5 @@
+**Figure 7**
+
 _**The Music Lesson**_
 
 ![](https://imgc.artprintimages.com/img/print/the-music-lesson-1788_u-l-o6fdg0.jpg?p=0)
