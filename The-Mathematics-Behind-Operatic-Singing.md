@@ -10,28 +10,42 @@ _Note:_ Performance of Monteverdi's Orfeo (https://www.planethugill.com/2015/09/
 
 # The Operatic Voice
 In the musical aspect, one of the subcategories is vocal type. In order to match performers to roles, a system was created to categorize voice types. 
-### Soprano 
-Sopranos are the highest female singing voice. They usually play the young girl or lead female character (heroine). Most women are sopranos. One of the most famous pieces that shows the soprano voice is [The Queen of the Night aria](https://www.youtube.com/watch?v=YuBeBjqKSGQ) from _The Magic Flute_.   
+> ### Soprano 
+> Sopranos are the highest female singing voice. They usually play the young girl or lead female character (heroine). Most women are sopranos. One of the most famous pieces that shows the soprano voice is [The Queen of the Night aria](https://www.youtube.com/watch?v=YuBeBjqKSGQ) from _The Magic Flute_.   
 
-### Mezzo-Soprano
-A Mezzo-soprano is the middle female singing voice. They usually play mothers, caretakers, villainesses, seductive heroines, and sometimes even young boys in what are called "pants roles". Take for instance [Cherubino in _The Marriage of Figaro_ by Mozart](https://www.youtube.com/watch?v=1nRObrCLKNs).   
+> ### Mezzo-Soprano
+> A Mezzo-soprano is the middle female singing voice. They usually play mothers, caretakers, villainesses, seductive heroines, and sometimes even young boys in what are called "pants roles". Take for instance [Cherubino in _The Marriage of Figaro_ by Mozart](https://www.youtube.com/watch?v=1nRObrCLKNs).   
+>   
+> ### Contralto
+> Contraltos are the lowest female singing voice. They usually play older females or special character parts such as witches and old gypsies.   
+
+> ### Countertenor
+> Countertenors are the highest male singing voice. They fall within the same range of a mezzo-soprano. These roles were mostly used in early opera, but eventually fell out of fashion.    
+
+> ### Tenor
+> Tenors are the highest male singing voice. They usually play the hero or the love interest. For instance, considered to be "one of the most beautiful" arias, ["Nessun Dorma" from _Turandot_ by Puccini](https://www.youtube.com/watch?v=Q_hLh4qCqpg).    
+
+> ### Baritone
+> Baritones are the middle male singing voice. Depending on the type of opera (comedic, serious, or tragic), they usually play the roles of unloved husbands to villains. A good example of a baritone singer is seen [here](https://www.youtube.com/watch?v=j1mdDkkMfmY).   
+
+> ### Bass
+> The bass is the lowest male singing voice. Depending on the type of opera (comedic, serious, or tragic), they usually play roles that suggest wisdom, or an old character. An example is seen [in this moment](https://www.youtube.com/watch?v=59oN4UdwOxU) from Verdi's _Don Carlo_.    
   
-### Contralto
-Contraltos are the lowest female singing voice. They usually play older females or special character parts such as witches and old gypsies.   
-
-### Countertenor
-Countertenors are the highest male singing voice. They fall within the same range of a mezzo-soprano. These roles were mostly used in early opera, but eventually fell out of fashion.    
-
-### Tenor
-Tenors are the highest male singing voice. They usually play the hero or the love interest. For instance, considered to be "one of the most beautiful" arias, ["Nessun Dorma" from _Turandot_ by Puccini](https://www.youtube.com/watch?v=Q_hLh4qCqpg).    
-
-### Baritone
-Baritones are the middle male singing voice. Depending on the type of opera (comedic, serious, or tragic), they usually play the roles of unloved husbands to villains. A good example of a baritone singer is seen [here](https://www.youtube.com/watch?v=j1mdDkkMfmY).   
-
-### Bass
-The bass is the lowest male singing voice. Depending on the type of opera (comedic, serious, or tragic), they usually play roles that suggest wisdom, or an old character. An example is seen [in this moment](https://www.youtube.com/watch?v=59oN4UdwOxU) from Verdi's _Don Carlo_.    
-
 # Math: A Performer
+One of the things that makes opera so unique and powerful is that it takes advantage of the spectrum of human singing voices. To become a professional opera singer, it takes years of practice and physical training. For instance, the key in producing quality sound is good breath support. In order to sing long phrases, opera singers access their full lung capacity by taking on a certain posture. They keep their torso elongated and release the lower abdomen and diaphragm muscles to allow air to enter into the lower lobes of the lungs (ref7). Air from the lungs then force the vocal folds, or vocal cords apart and air flow builds up between them (ref8). Then the natural elastic qualities of the folds and what is known as the [Bernoulli effect](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#the-bernoulli-effect) cause the folds to close again.    
+    
+Figure 4    
+
+![](https://www.phon.ucl.ac.uk/courses/spsci/iss/images/larynx-coronal-flow.png)    
+_Note_. Anatomical comparison of the phonation process with the Bernoulli effect (https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.)
+## The Bernoulli Effect
+The Bernoulli principle is one of [Daniel Bernoulli](https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/)'s greatest works where he considered the basic properties of fluid flow, pressure, density and velocity (ref 9). Essentially what his principle says is that, "when a fluid (air, water, anything that flows) flows through a pipe, and is forced through a narrower section, the pressure decreases while the velocity increases" (ref 10).    
+This concept may seem counterintuitive, since we would like to think that more pressure means more velocity.    
+    
+Figure 5    
+
+![image](https://user-images.githubusercontent.com/115031656/198926604-2f7adbdc-d756-43c6-b601-c1d96362cb65.png)    
+_Note_. Analogous comparison of the Bernoulli effect with a highway. (https://www.phonetik.uni-muenchen.de/~hoole/kurse/handouts_phys1/pk_bernoulli_text.pdf)
 
 # Further Readings
 
@@ -43,4 +57,8 @@ The bass is the lowest male singing voice. Depending on the type of opera (comed
 5. https://www.baroque.org/baroque/whatis#top (5)
 * https://www.planethugill.com/2015/09/monteverdis-lorfeo-from-jordi-savall.html (pic 1) 
 * https://www.sfopera.com/learn/about-opera/a-short-guide-to-opera-voices/ (6) 
+* https://issuu.com/bostonlyricopera/docs/giulio_cesare_r3_page/s/10637295 (7)
+* https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow. (8)
+* https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/ (9)
+* http://www.vocaltechnique.ca/venturi.htm (10).
  
