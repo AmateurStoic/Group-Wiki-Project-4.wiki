@@ -32,11 +32,10 @@ Inversion is the rearrangement of the top-to-bottom elements in an interval, a c
 _Note._ Inversion, Melodic inversion in Invention No. 1 in C Major by J.S. Bach (https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html)
 
 #  The relation of Set Theory between Mathematics and Music
+We can relate music theory to math set theory by classifying the sets. These sets in music can be almost anything with the same characteristics. A group of notes that make a melody is a set. Certain types of notes, keys, and tones can make different genres of music such as pop 
 
-We can relate music to set theory by classifying the sets that make up genres of music. A bunch of notes will make a song which will in turn a bunch of songs will make a certain genre or type of music. 
-An example of a "set" in music is octaves and scales
+We can relate music to set theory by classifying the sets that make up genres of music. A bunch of notes will make a song which will in turn a bunch of songs will make a certain genre or type of music. Rock music for instance uses 12 notes of A through G with additional modifications including sharps and flats. These notes can be duplicated either in higher or lower registers using the same names. Popular music can use any chords, or a set of scales in major or minor of a note, like Coldplay- Viva la Vida that uses F-major -> G-major -> C-major -> A-minor. 
 
-
-My sources (will make better later): https://plato.stanford.edu/entries/settheory-early/ , https://plato.stanford.edu/entries/set-theory/#:~:text=Set%20theory%2C%20as%20a%20separate,counted%20using%20the%20natural%20numbers, https://www.britannica.com/art/inversion-music, https://blogs.law.gwu.edu/mcir/2018/12/20/transpose/
+My sources (will make better later): https://plato.stanford.edu/entries/settheory-early/ , https://plato.stanford.edu/entries/set-theory/#:~:text=Set%20theory%2C%20as%20a%20separate,counted%20using%20the%20natural%20numbers, https://www.britannica.com/art/inversion-music, https://blogs.law.gwu.edu/mcir/2018/12/20/transpose/ , https://davidkulma.com/musictheory/rockpopharmony.
 
 
