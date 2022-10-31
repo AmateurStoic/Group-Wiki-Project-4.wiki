@@ -6,12 +6,12 @@ _The Music Lesson_
 
 _Note_. By Michel Garnier, 1788, painting, oil on panel, Meisterdruke
 
-* Origins of Musical Instruments
+## Origins of Musical Instruments
 Music would not be possible if it were not for the instruments from which the sounds come from. Musical instruments have been dated back to prehistoric times, but it is highly disputed when the first instrument was created. Researchers believe that one of the earliest flutes discovered originated from the [Hohle Fels](https://uni-tuebingen.de/en/faculties/faculty-of-science/departments/geosciences/work-groups-contacts/prehistory-and-archaeological-sciences/ina/early-prehistory-quaternary-ecology/research/excavations/germany/hohle-fels/) cave in Germany. Carved from an animal bone, many characteristics of the present-day flute were found on this ancient instrument. The simplicity of wind instruments like the flute makes wind instruments one of the most common instruments. Today, we see the significant impact that music has on people and their culture. 
 
  In India, the [Sitar](https://learn.podium.school/music/sitar-instrument/) is a stringed instrument consisting of 18 to 21 strings. Its complex shape and unique tone set it apart from other stringed instruments such as the guitar. The [Teponaztli](https://www.metmuseum.org/art/collection/search/312583) spit drum of Central Mexico was used by the [Aztec](https://www.worldhistory.org/Aztec_Civilization/) civilization for dances and rituals, and even helped with communicating during war. There are thousands of instruments found today, and a commonality that all instruments share is the reliance on the principles of mathematics.
 ## Classification of Instruments
- All instruments can be classified into 4 categories: [Idiophones, Membranophones, Chordophones, and Aerophones](https://www.goshen.edu/academics/music/mary-k-oyer-african-music-archive/instrument-classification/). The difference between the four categories is the method of vibration being utilized within or by the instrument.
+ All instruments can be classified into four categories: [Idiophones, Membranophones, Chordophones, and Aerophones](https://www.goshen.edu/academics/music/mary-k-oyer-african-music-archive/instrument-classification/). The difference between the four categories is the method of vibration being utilized within or by the instrument.
 ### Idiophones
 Idiophones are instruments in which vibration of the entire instrument gives its sound. Examples of this category are the cymbals, the triangle, and maracas. 
 ### Membranophones
@@ -30,10 +30,17 @@ Perhaps the most recognized instruments of the 17th century were string instrume
 Mathematically, the frequency of a vibrating string is given by Mersenne's Laws, which help to explain the construction and operation of string instruments. While two string instruments may play the same note, their tones or harmonies will be different. The frequency of the note played is a result of the vibrations of the string when plucked. Frequency is a function of a string's length and tension, as well as its diameter and density.The frequency is directly proportional to the tension of the string, and inversely proportional to the diameter, density, and length of the string. 
  
 ## References
-The Physics of Music and Musical Instruments. Docslib. (n.d.). Retrieved October 21, 2022, from https://docslib.org/doc/4670468/the-physics-of-music-and-musical-instruments#pf1b  
+The Physics of Music and Musical Instruments. Docslib. (n.d.). Retrieved October 21, 2022, from https://docslib.org/doc/4670468/the-physics-of-music-and- 
+
+***
+musical-instruments#pf1b  
 
 Hohle Fels. University of Tübingen. (2021, April 20). Retrieved October 25, 2022, from https://uni-tuebingen.de/en/faculties/faculty-of-science/departments/geosciences/work-groups-contacts/prehistory-and-archaeological-sciences/ina/early-prehistory-quaternary-ecology/research/excavations/germany/hohle-fels/ 
+
+***
 
 Sitar instrument classical music- overview, facts and types: Music. Podium School. (2022, April 4). Retrieved October 30, 2022, from https://learn.podium.school/music/sitar-instrument/ 
 
 Drum (Teponaztli) 15th–16th century. Metmuseum.org. (n.d.). Retrieved October 30, 2022, from https://www.metmuseum.org/art/collection/search/312583 
+
+Pujol, R. (2018, June 6). Journey into the world of hearing - specialists. Cochlea. Retrieved October 30, 2022, from http://www.cochlea.org/en/hear/human-auditory-range 
