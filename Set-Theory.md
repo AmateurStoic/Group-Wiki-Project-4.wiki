@@ -1,8 +1,11 @@
+## Set Theory in Mathematics
 Set theory was first discovered in Mathematics during the 1800s, more specifically in-between the years of 1873 to 1897 by mainly the works of Georg Cantor and Richard Dedekind. <picture of Cantor>
 
 Set theory is mainly about collections which are called sets. The objects within those sets are called elements or a member of. For instance, the set of integers is {...,-4,-3,-2,-1,0,1,2,3,4,...} and some of the elements found in the set of integers is -1,0,1, and 2. The other topics in set theory include cardinality/cardinals, axioms, functions, continuum, and forcing. 
 
 We can relate music to set theory by classifying the sets that make up genres of music. A bunch of notes will make a song which will in turn a bunch of songs will make a certain genre or type of music. 
+
+## Set Theory in Music
 
 While set theory was discovered in the 19th century, music theory has been around as early as notorious mathematician Pythagoras, who looked at the science behind music and the beginnings of scales, in 600 BC. An example of a "set" in music is octaves and scales. 
 
