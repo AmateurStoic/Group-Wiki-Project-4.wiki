@@ -1,9 +1,13 @@
 **Figure 3**
+
+_Georg Cantor_ 
+
 ![](https://cdn.britannica.com/29/129929-004-45A7A5DD/Georg-Cantor.jpg)
-_Picture of Georg Cantor_
+
+_Note._ Photo by courtesy of Martin-Luther-Universität Halle-Wittenberg
 
 ## Set Theory in Mathematics
-Set theory was first discovered in Mathematics during the 1800s, more specifically in-between the years of 1873 to 1897 by mainly the works of Georg Cantor and Richard Dedekind. <picture of Cantor>
+Set theory was first discovered in Mathematics during the 1800s, more specifically in-between the years of 1873 to 1897 by mainly the works of Georg Cantor and Richard Dedekind.
 
 Set theory is mainly about collections which are called sets. The objects within those sets are called elements or a member of. For instance, the set of integers is {...,-4,-3,-2,-1,0,1,2,3,4,...} and some of the elements found in the set of integers is -1,0,1, and 2. The other topics in set theory include cardinality/cardinals, axioms, functions, continuum, and forcing. 
 
