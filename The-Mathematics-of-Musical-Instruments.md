@@ -2,7 +2,7 @@ _**The Music Lesson**_
 
 ![](https://imgc.artprintimages.com/img/print/the-music-lesson-1788_u-l-o6fdg0.jpg?p=0)
 
-Note. Oil on panel by Michel Garnier
+_Note_. By Michel Garnier, 1788, painting, oil on panel, Meisterdruke
 
 Music would not be possible if it were not for the instruments from which the sounds come from. Musical instruments have been dated back to prehistoric times, but it is highly disputed when the first instrument was created. Researchers believe that one of the earliest flutes discovered originated from the [Hohle Fels](https://uni-tuebingen.de/en/faculties/faculty-of-science/departments/geosciences/work-groups-contacts/prehistory-and-archaeological-sciences/ina/early-prehistory-quaternary-ecology/research/excavations/germany/hohle-fels/) cave in Germany. Carved from an animal bone, many characteristics of the present-day flute were found on this ancient instrument. The simplicity of wind instruments like the flute makes wind instruments one of the most common instruments. Today, we see the significant impact that music has on people and their culture. 
 
@@ -28,6 +28,9 @@ Mathematically, the frequency of a vibrating string is given by Mersenne's Laws,
  
 ## References
 The Physics of Music and Musical Instruments. Docslib. (n.d.). Retrieved October 21, 2022, from https://docslib.org/doc/4670468/the-physics-of-music-and-musical-instruments#pf1b  
+
 Hohle Fels. University of Tübingen. (2021, April 20). Retrieved October 25, 2022, from https://uni-tuebingen.de/en/faculties/faculty-of-science/departments/geosciences/work-groups-contacts/prehistory-and-archaeological-sciences/ina/early-prehistory-quaternary-ecology/research/excavations/germany/hohle-fels/ 
+
 Sitar instrument classical music- overview, facts and types: Music. Podium School. (2022, April 4). Retrieved October 30, 2022, from https://learn.podium.school/music/sitar-instrument/ 
+
 Drum (Teponaztli) 15th–16th century. Metmuseum.org. (n.d.). Retrieved October 30, 2022, from https://www.metmuseum.org/art/collection/search/312583 
