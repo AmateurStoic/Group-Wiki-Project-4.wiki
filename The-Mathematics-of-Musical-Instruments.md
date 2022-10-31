@@ -2,7 +2,7 @@ _**The Music Lesson**_
 
 ![](https://imgc.artprintimages.com/img/print/the-music-lesson-1788_u-l-o6fdg0.jpg?p=0)
 
-Oil on panel
+Note. Oil on panel by Michel Garnier
 
 Music would not be possible if it were not for the instruments from which the sounds come from. Musical instruments have been dated back to prehistoric times, but it is highly disputed when the first instrument was created. Researchers believe that one of the earliest flutes discovered originated from the [Hohle Fels](https://uni-tuebingen.de/en/faculties/faculty-of-science/departments/geosciences/work-groups-contacts/prehistory-and-archaeological-sciences/ina/early-prehistory-quaternary-ecology/research/excavations/germany/hohle-fels/) cave in Germany. Carved from an animal bone, many characteristics of the present-day flute were found on this ancient instrument. The simplicity of wind instruments like the flute makes wind instruments one of the most common instruments. Today, we see the significant impact that music has on people and their culture. 
 
