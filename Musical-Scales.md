@@ -44,6 +44,12 @@ P<sub>3</sub> = P<sub>0</sub>(1+_r_)<sup>3</sup>
 
 P<sub>4</sub> = P<sub>0</sub>(1+_r_)<sup>4</sup>
 
+12 half-steps on a musical scale constitutes an octave and doubles the frequency:
+
+P<sub>12</sub> = P<sub>0</sub>(1+_r_)<sup>12</sup> = 2P<sub>0</sub>
+
+Algebraic calculation of _r_ is a fixed ratio between half-steps of ~0.059463.
+
 (Matsumoto, 2020)
 
 
