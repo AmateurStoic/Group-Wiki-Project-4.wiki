@@ -31,7 +31,21 @@ The musical scales used in the context of 1600 – 1800 CE have two important ch
 The mathematics of the scales is calculated as follows:
 Let P<sub>0</sub> be the frequency of the first note in a scale. Each half-step movement to the next note requires a fixed ratio increase (represented by _r_ as a decimal percentage).
 
-The second note in the frequency is represented as P<sub>1</sub> = P<sub>0</sub>(1+_r_).
+The second note in the frequency is represented as: 
+P<sub>1</sub> = P<sub>0</sub>(1+_r_).
+
+Proceeding to the next note - a half-step up - the previous value is multiplied by the same multiplier:
+ 
+P<sub>2</sub> = P<sub>1</sub>(1+_r_) = P<sub>0</sub>(1+_r_)(1+_r_) = P<sub>0</sub>(1+_r_)<sup>2</sup>
+
+Subsequent note changes follow an exponential growth pattern:
+
+P<sub>3</sub> = P<sub>0</sub>(1+_r_)<sup>3</sup>
+
+P<sub>4</sub> = P<sub>0</sub>(1+_r_)<sup>4</sup>
+
+(Matsumoto, 2020)
+
 
 
 
