@@ -96,7 +96,7 @@ The major and minor (diatonic) scales used today were perfected during the Baroq
 
 Bailey, D. (2021, June 4). _Bach as mathematician_. Math Scholar. https://mathscholar.org/2021/06/bach-as-mathematician/
 
-Essential Humanities. (2010). _Tonality_. Essential Humanities. http://www.essential-humanities.net/art-supplementary/tonality/
+Essential Humanities. (n.d.). _Tonality_. Essential Humanities. http://www.essential-humanities.net/art-supplementary/tonality/
 
 Jones, B. (2020, November 30). _The formula to major and minor scales_. Live Aspects. https://liveaspects.com/the-formula-to-major-minor-scales/
 
