@@ -48,7 +48,7 @@ P<sub>4</sub> = P<sub>0</sub>(1+_r_)<sup>4</sup>
 
 P<sub>12</sub> = P<sub>0</sub>(1+_r_)<sup>12</sup> = 2P<sub>0</sub>
 
-Algebraic calculation of _r_ is a fixed ratio between half-steps of ~0.059463. (Matsumoto, 2020)
+Algebraic calculation of _r_ is a fixed ratio between half-steps of ~1.059463. (Matsumoto, 2020)
 
 
 ## Major-Minor Tonality
@@ -61,7 +61,7 @@ Signatures of Major and Minor Keys
 
 _Note_. Table showing the composition of the major and minor keys, Taryn Borcky (http://tarynborckyband.weebly.com/uploads/8/8/1/7/88176856/d9650c3c4bd60defffeabf8e5a4d2ebb_orig.jpg) 
 
-Musically, a scale is simply the twelve notes of an octave. Each of the major and minor scales has seven notes - or [tones](https://www.musicalexpert.org/what-is-a-musical-tone.htm) - plus the "root" note of the next octave. Between these notes are seven intervals - five tone intervals and two [semitone](https://hellomusictheory.com/learn/semitones-tones/) intervals. This type of scale is also referred to as [diatonic](https://www.pianoscales.org/diatonic.html). A song or piece of music is built around a certain scale - or [key](https://www.studybass.com/lessons/harmony/keys-in-music/). (Jones, 2020) This is also the tonality of the piece. (Essential Humanities, 2010) The placement of the semitone intervals within a scale determines whether it is major or minor. (Jones, 2020) The following two diagrams of piano keys show the difference between the C-Major and C-Minor scales.
+Musically, a scale is simply the twelve notes of an octave. Each of the major and minor scales has seven notes - or [tones](https://www.musicalexpert.org/what-is-a-musical-tone.htm) - plus the "root" note of the next octave. Between these notes are seven intervals - five tone intervals and two [semitone](https://hellomusictheory.com/learn/semitones-tones/) intervals. This type of scale is also referred to as [diatonic](https://www.pianoscales.org/diatonic.html). A song or piece of music is built around a certain scale - or [key](https://www.studybass.com/lessons/harmony/keys-in-music/). (Jones, 2020) This is also the [tonality](https://www.schoolofcomposition.com/what-is-tonality-in-music/) of the piece. (Essential Humanities, 2010) The placement of the semitone intervals within a scale determines whether it is major or minor. (Jones, 2020) The following two diagrams of piano keys show the difference between the C-Major and C-Minor scales.
 
 **Figure 4**
 
@@ -89,7 +89,7 @@ _Johann Sebastian Bach_
 
 _Note_. Elias Gottlob Haussmann (1748), David Bailey (https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg)
 
-The major and minor (diatonic) scales used today were perfected during the Baroque era (~1600 – 1750 CE). The myriad of developments in mathematics during the same time were intertwined with musical composition. An example is the mathematical correlation between notes and pitch. As shown in the section above, octaves are “separated by a factor of two”. The fifth interval of an octave has the ratio 3/2. The half-step progressions “separated in ratio by the twelfth root of two” – 1.059463 – comprise the [“tempered” music scale](http://hyperphysics.gsu.edu/hbase/Music/et.html) of Baroque music. (Bailey, 2021) Composers like Bach made use of major and minor [tonality](https://www.schoolofcomposition.com/what-is-tonality-in-music/). “Tone-semitone” formulas facilitated the creation of pieces such as [_The Well-Tempered Clavier_](https://www.youtube.com/watch?v=1osi_pQcUdM) in 1722. In it, Bach used all 24 major and minor keys. (Vox-Pop, 2021) 
+The major and minor (diatonic) scales used today were perfected during the Baroque era (~1600 – 1750 CE). The myriad of developments in mathematics during the same time were intertwined with musical composition. An example is the mathematical correlation between notes and pitch. As shown in the section above, octaves are “separated by a factor of two”. The fifth interval of an octave has the ratio 3/2. The half-step progressions “separated in ratio by the twelfth root of two” – 1.059463 – comprise the [“tempered” music scale](http://hyperphysics.gsu.edu/hbase/Music/et.html) of Baroque music. (Bailey, 2021) Composers like Bach made use of major and minor tonality. “Tone-semitone” formulas facilitated the creation of pieces such as [_The Well-Tempered Clavier_](https://www.youtube.com/watch?v=1osi_pQcUdM) in 1722. In it, Bach used all 24 major and minor keys. (Vox-Pop, 2021) 
 
 
 ## References
