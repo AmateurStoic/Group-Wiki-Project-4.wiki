@@ -6,7 +6,7 @@ _Menuet_
 
 _Note._ Major and minor music scales shown in sheet music written by Johann Sebastian Bach, c. 1725, Andrew Lawrence-King (https://andrewlawrenceking.com/2020/06/02/vraie-mouvement-introduction-to-french-baroque-dance-music/)
  
-The major and minor scales used today were formulated during the Baroque era (~1600 – 1750 CE). The myriad of developments in mathematics during the same time were intertwined with musical composition. (Vox-Pop, 2021)
+
 
 
 
@@ -44,7 +44,7 @@ P<sub>3</sub> = P<sub>0</sub>(1+_r_)<sup>3</sup>
 
 P<sub>4</sub> = P<sub>0</sub>(1+_r_)<sup>4</sup>
 
-12 half-steps on a musical scale constitutes an octave and doubles the frequency:
+12 half-steps - or semitones (Vox-Pop, 2021) - on a musical scale constitute an octave and double the frequency:
 
 P<sub>12</sub> = P<sub>0</sub>(1+_r_)<sup>12</sup> = 2P<sub>0</sub>
 
@@ -57,7 +57,7 @@ Algebraic calculation of _r_ is a fixed ratio between half-steps of ~0.059463.
 
 ### Scales in the 17th and 18th Centuries (CE)
 
-
+The major and minor scales used today were formulated during the Baroque era (~1600 – 1750 CE). The myriad of developments in mathematics during the same time were intertwined with musical composition. Baroque composers, like Beethoven and Bach made use of major and minor tonality. “Tone-semitone” formulas facilitated the creation of pieces such as _The Well-Tempered Clavier_ in 1722. In it, he used all 24 major and minor keys. (Vox-Pop, 2021) 
 
 
 ### References
