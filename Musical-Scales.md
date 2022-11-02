@@ -1,4 +1,4 @@
-**Figure 2**
+**Figure 1**
 
 _Menuet_
 
@@ -14,7 +14,7 @@ _Note._ Major and minor music scales shown in sheet music written by Johann Seba
 ### Music as Sound
 Sound – specifically music – is created by a vibration from a string, a drum face, a chime, or even a reed. This vibration causes the surrounding air to move, making a wave that travels to the ear. The frequency of the wave as it contacts the eardrum determines the perception of pitch. (Reitman, 2021) Strings are a good example to use for the nature of vibration and pitch – which result from variability in length, thickness, and tension. The up and down motion – or oscillation – of the strings is measured in cycles per second (cps) or Hertz (Hz). The vibration of a string immobilized only at its ends is called its fundamental frequency. This is the “lowest” sound to emanate from the string. If the string is held still at its midpoint and plucked again, the frequency is doubled while the wavelength is halved. The sound produced is a higher pitch and the difference between the two pitches is an octave. (Matsumoto, 2020)
 
-**Figure 3**
+**Figure 2**
 
 Harmonic frequencies
 
@@ -24,7 +24,7 @@ _Note._ The difference in harmonics and pitch shown by the change in frequency a
 
 
 ### What is a scale?
-The musical scales used in the context of 1600 – 1800 CE have two important characteristics: 
+The musical scales have two important characteristics: 
 * They begin and end with two pitches that are an octave apart – the frequency of the first note is half that of the last note.
 * The entire octave is equally divided into twelve steps.
 
@@ -48,20 +48,44 @@ P<sub>4</sub> = P<sub>0</sub>(1+_r_)<sup>4</sup>
 
 P<sub>12</sub> = P<sub>0</sub>(1+_r_)<sup>12</sup> = 2P<sub>0</sub>
 
-Algebraic calculation of _r_ is a fixed ratio between half-steps of ~0.059463.
-
-(Matsumoto, 2020)
+Algebraic calculation of _r_ is a fixed ratio between half-steps of ~0.059463. (Matsumoto, 2020)
 
 
+### Major-Minor Tonality
+
+**Figure 3**
+
+_Signatures of Major and Minor Keys_
+
+![](http://tarynborckyband.weebly.com/uploads/8/8/1/7/88176856/d9650c3c4bd60defffeabf8e5a4d2ebb_orig.jpg)
+
+_Note_. Table showing the composition of the major and minor keys. Taryn Borcky (http://tarynborckyband.weebly.com/uploads/8/8/1/7/88176856/d9650c3c4bd60defffeabf8e5a4d2ebb_orig.jpg) 
+
+Musically, a scale is simply the twelve notes of an octave. Each of the major and minor scales has seven notes - or tones - plus the "root" note of the next octave. Between these notes are seven intervals - five tone intervals and two semitone intervals. This type of scale is also referred to as diatonic. A song or piece of music is built around a certain scale - or key. (Jones, 2020) This is also the tonality of the piece. (Essential Humanities, 2010) 
 
 
 ### Scales in the 17th and 18th Centuries (CE)
 
-The major and minor scales used today were formulated during the Baroque era (~1600 – 1750 CE). The myriad of developments in mathematics during the same time were intertwined with musical composition. Baroque composers, like Beethoven and Bach made use of major and minor tonality. “Tone-semitone” formulas facilitated the creation of pieces such as _The Well-Tempered Clavier_ in 1722. In it, he used all 24 major and minor keys. (Vox-Pop, 2021) 
+**Figure 4**
+
+_Johann Sebastian Bach_
+
+![](https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg)
+
+_Note_. Elias Gottlob Haussmann (1748)
+
+The major and minor (diatonic) scales used today were formulated during the Baroque era (~1600 – 1750 CE). The myriad of developments in mathematics during the same time were intertwined with musical composition. An example is the mathematical correlation between notes and pitch. As shown in the section above, octaves are “separated by a factor of two”. The fifth interval of an octave has the ratio 3/2. The half-step progressions “separated in ratio by the twelfth root of two” – 1.059463 – comprise the “tempered” music scale Baroque music. (Bailey, 2021) Composers like Bach made use of major and minor tonality. “Tone-semitone” formulas facilitated the creation of pieces such as _The Well-Tempered Clavier_ in 1722. In it, Bach used all 24 major and minor keys. (Vox-Pop, 2021) 
 
 
 ### References
-Matsumoto, S. (2020, September 12). _Musical Scales_. LibreTexts. https://math.libretexts.org/Courses/College_of_the_Canyons/Math_100%3A_Liberal_Arts_Mathematics_(Saburo_Matsumoto)/07%3A_Mathematics_and_the_Arts/7.03%3A_Musical_Scales  
+
+Bailey, D. (2021, June 4). _Bach as mathematician_. Math Scholar. https://mathscholar.org/2021/06/bach-as-mathematician/
+
+Essential Humanities. (2010). _Tonality_. Essential Humanities. http://www.essential-humanities.net/art-supplementary/tonality/
+
+Jones, B. (2020, November 30). _The formula to major and minor scales_. Live Aspects. https://liveaspects.com/the-formula-to-major-minor-scales/
+
+Matsumoto, S. (2020, September 12). _Musical scales_. LibreTexts. https://math.libretexts.org/Courses/College_of_the_Canyons/Math_100%3A_Liberal_Arts_Mathematics_(Saburo_Matsumoto)/07%3A_Mathematics_and_the_Arts/7.03%3A_Musical_Scales  
 
 Reitman, B. (2021, May 12). _The mathematical nature of musical scales_. Cantor's Paradise. https://borisreitman.medium.com/the-nature-of-musical-sound-39bf974e63b1
 
