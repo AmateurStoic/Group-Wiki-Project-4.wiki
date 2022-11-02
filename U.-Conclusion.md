@@ -1,4 +1,4 @@
-**Figure ??**
+**Figure 1**
 
 Violin and old books
 
