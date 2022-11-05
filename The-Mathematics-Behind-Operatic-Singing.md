@@ -1,12 +1,13 @@
 Along with the musical advances previously mentioned, a new _form_ of music came about during this time period known as [opera](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#what-is-opera). Without realizing, you have probably heard opera at some point.  It may have been from a movie, the radio, a music course, or even at an opera event itself. On that account, the following is a quick overview of all things opera, but more importantly how mathematics has its own appearance in this performance.   
    
 # What is Opera
-Opera is a dramatic story told through song that includes instruments and is performed on stage ([4](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#4-music-of-the-baroque-nd-what-is-baroque-music-httpswwwbaroqueorgbaroquewhatistop)). It originated in Italy during the 17th century; however, the concept of opera can be traced back to ancient Greek with their plays that included songs and music ([8](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#8-the-atlanta-opera-nd-opera-101-httpswwwatlantaoperaorgopera101)). The earliest surviving opera is [_Euridice_](https://en.wikipedia.org/wiki/Euridice_(Peri)) written by Italian [Jacopo Peri](https://www.newworldencyclopedia.org/entry/Jacopo_Peri) in 1600. The earliest most known opera however, is _[Orfeo](https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/monteverdis-lorfeo/)_ written by [Claudio Monteverdi](https://www.britannica.com/biography/Claudio-Monteverdi) in 1607 ([6](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#6-opera-north-nd-a-brief-history-of-opera-httpswwwoperanorthcoukexplore-operaa-brief-history-of-operatextand20instrumental20music-the20first20operathe20duke20of20mantua27s20court)). There are three main elements that make up an opera: the music, the drama, and the spectacle ([8](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#8-the-atlanta-opera-nd-opera-101-httpswwwatlantaoperaorgopera101)). Each element is then further divided into subcategories. 
+Opera is a dramatic story told through song that includes instruments and is performed on stage ("What is Baroque Music", n.d.). It originated in Italy during the 17th century; however, the concept of opera can be traced back to ancient Greek with their plays that included songs and music ("Opera 101, n.d.). The earliest surviving opera is [_Euridice_](https://en.wikipedia.org/wiki/Euridice_(Peri)) written by Italian [Jacopo Peri](https://www.newworldencyclopedia.org/entry/Jacopo_Peri) in 1600. The earliest most known opera however, is _[Orfeo](https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/monteverdis-lorfeo/)_ written by [Claudio Monteverdi](https://www.britannica.com/biography/Claudio-Monteverdi) in 1607 ("A Brief History of Opera", n.d.). There are three main elements that make up an opera: the music, the drama, and the spectacle ("Opera 101, n.d.). Each element is then further divided into subcategories. 
    
-Figure 3   
+Figure 1    
+Performance of Monteverdi's Orfeo.    
 
 ![](https://3.bp.blogspot.com/-nLNCWXoDzeQ/VeneNpiOppI/AAAAAAAAPLs/z_0DUskPh3E/s1600/orfeo2.jpg)   
-_Note:_ Performance of Monteverdi's Orfeo (https://www.planethugill.com/2015/09/monteverdis-lorfeo-from-jordi-savall.html)
+_Note._ From Monteverdi's _L'Orfeo_, by G. Deflo, c. 2002, Planet Hugill (https://www.planethugill.com/2015/09/monteverdis-lorfeo-from-jordi-savall.html). Copyright by Gilbert Deflo.
 
 # The Operatic Voice
 In the musical aspect, one of the subcategories is vocal type. In order to match performers to roles, a system was created to categorize voice types. 
@@ -32,27 +33,30 @@ In the musical aspect, one of the subcategories is vocal type. In order to match
 > The bass is the lowest male singing voice. Depending on the type of opera (comedic, serious, or tragic), they usually play roles that suggest wisdom, or an old character. An example is seen [in this moment](https://www.youtube.com/watch?v=59oN4UdwOxU) from Verdi's _Don Carlo_.    
   
 # Math: A Performer
-One of the things that makes opera so unique and powerful is that it takes advantage of the spectrum of human singing voices. To become a professional opera singer, it takes years of practice and physical training. For instance, the key in producing quality sound is good breath support. In order to sing long phrases, opera singers access their full lung capacity by taking on a certain posture. They keep their torso elongated and release the lower abdomen and diaphragm muscles to allow air to enter into the lower lobes of the lungs ([1](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#1-boston-lyric-opera-nd-the-science-and-art-of-opera-issuu-retrieved-october-29-2022-from-httpsissuucombostonlyricoperadocsgiulio_cesare_r3_pages10637295)). Air from the lungs then force the vocal folds, or vocal cords apart and air flow builds up between them ([10](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#10-ucl-division-of-psychology-and-language-sciences-nd-voice-pals1004-introduction-to-speech-science-httpswwwphonuclacukcoursesspsciissweek4phptextphonation20cycle-in20the20normaltextair20from20the20lungs20forcesinside20a20constricted20fluid20flow)). Then the natural elastic qualities of the folds and what is known as the [Bernoulli effect](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#the-bernoulli-effect) cause the folds to close again.    
+One of the things that makes opera so unique and powerful is that it takes advantage of the spectrum of human singing voices. To become a professional opera singer, it takes years of practice and physical training. For instance, the key in producing quality sound is good breath support. In order to sing long phrases, opera singers access their full lung capacity by taking on a certain posture. They keep their torso elongated and release the lower abdomen and diaphragm muscles to allow air to enter into the lower lobes of the lungs ("The Science and Art of Opera", n.d.). Air from the lungs then force the vocal folds, or vocal cords apart and air flow builds up between them ("PALS1004 Introduction to Speech Science", 2018). Then the natural elastic qualities of the folds and what is known as the [Bernoulli effect](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#the-bernoulli-effect) cause the folds to close again.    
     
-Figure 4    
+Figure 2    
+Vocal folds closing by the Bernoulli effect.     
 
 ![](https://www.phon.ucl.ac.uk/courses/spsci/iss/images/larynx-coronal-flow.png)    
-_Note_. Anatomical comparison of the phonation process with the Bernoulli effect (https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.)
+_Note_. From _Voice_, by M. Huckvale, c. 2017, Introduction to Speech Sciences (https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.). Copyright by Mark Huckvale.
 ## The Bernoulli Effect
 The Bernoulli principle is one of [Daniel Bernoulli](https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/)'s greatest works where he considered the basic properties of fluid flow, pressure, density and velocity ([5](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#5-oconner-jj-and-robertson-ef-september-1998-daniel-bernoulli-mactutor-httpsmathshistoryst-andrewsacukbiographiesbernoulli_daniel)). Essentially what his principle says is that, "when a fluid (air, water, anything that flows) flows through a pipe, and is forced through a narrower section, the pressure decreases while the velocity increases" ([9](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#9-the-method-venturi-effect-nd-vocal-technique-retrieved-october-30-2022-from-httpwwwvocaltechniquecaventurihtm)).    
 This concept may seem counterintuitive, since we would like to think that more pressure means more velocity. Referring to the glottis (space between the vocal folds) as analogous to a "highway", and as the molecules of air analogous to a car allows for a better understanding of this concept. If all of the lanes except for one are blocked off, then the cars will move much slower. Once they pass the blockage, the cars will go at a higher velocity. In singing, the greater the distance reached by the air molecules represents a higher note. The velocity is the rate of vibrations of the vocal folds and thus the pressure decreases.      
     
-Figure 5    
+Figure 3    
+Analogous comparison of air molecules in the Bernoulli effect with a highway.     
 
 ![image](https://user-images.githubusercontent.com/115031656/198926604-2f7adbdc-d756-43c6-b601-c1d96362cb65.png)    
-_Note_. Analogous comparison of the Bernoulli effect with a highway (https://www.phonetik.uni-muenchen.de/~hoole/kurse/handouts_phys1/pk_bernoulli_text.pdf)    
+_Note_. From _Abbildungen und Texte zu den Themen Vibrationszyklus, Bernoulli-effekt und myoelastische-aerodynamische Theorie_, by Aus Perkins & Kent, c. 1995-1999, Phonetik (https://www.phonetik.uni-muenchen.de/~hoole/kurse/handouts_phys1/pk_bernoulli_text.pdf). Copyright by Aus Perkins & Kent.
      
     
-Figure 6    
+Figure 4    
+The Bernoulli equation.     
     
 ![image](https://user-images.githubusercontent.com/115031656/198932347-928cd12c-e971-45c0-a1da-a9f28fc02bb8.png)    
 
-_Note_. Bernoulli equation (http://hyperphysics.phy-astr.gsu.edu/hbase/pber.html#beq)
+_Note_. From _Bernoulli Equation_, by R. Nave, c. n.d., Hyperphysics (http://hyperphysics.phy-astr.gsu.edu/hbase/pber.html#beq). Copyright by R. Nave.
 
 
 
@@ -75,6 +79,6 @@ _Note_. Bernoulli equation (http://hyperphysics.phy-astr.gsu.edu/hbase/pber.html
 
 #### 9. The Method: Venturi Effect. (n.d.). Vocal Technique. Retrieved October 30, 2022, from http://www.vocaltechnique.ca/venturi.htm    
 
-#### 10. UCL Division of Psychology and Language Sciences. (n.d.). _Voice_. PALS1004 Introduction to Speech Science. https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.
+#### 10. UCL Division of Psychology and Language Sciences. (January 2018). _Voice_. PALS1004 Introduction to Speech Science. https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.
 
  
