@@ -41,7 +41,7 @@ Vocal folds closing by the Bernoulli effect.
 ![](https://www.phon.ucl.ac.uk/courses/spsci/iss/images/larynx-coronal-flow.png)    
 _Note_. From _Voice_, by M. Huckvale, c. 2017, Introduction to Speech Sciences (https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.). Copyright by Mark Huckvale.
 ## The Bernoulli Effect
-The Bernoulli principle is one of [Daniel Bernoulli](https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/)'s greatest works where he considered the basic properties of fluid flow, pressure, density and velocity ([5](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#5-oconner-jj-and-robertson-ef-september-1998-daniel-bernoulli-mactutor-httpsmathshistoryst-andrewsacukbiographiesbernoulli_daniel)). Essentially what his principle says is that, "when a fluid (air, water, anything that flows) flows through a pipe, and is forced through a narrower section, the pressure decreases while the velocity increases" ([9](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/The-Mathematics-Behind-Operatic-Singing/_edit#9-the-method-venturi-effect-nd-vocal-technique-retrieved-october-30-2022-from-httpwwwvocaltechniquecaventurihtm)).    
+The Bernoulli principle is one of [Daniel Bernoulli](https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/)'s greatest works where he considered the basic properties of fluid flow, pressure, density and velocity (O'Conner and Robertson, 1998). Essentially what his principle says is that, "when a fluid (air, water, anything that flows) flows through a pipe, and is forced through a narrower section, the pressure decreases while the velocity increases" (Findlay, n.d.).    
 This concept may seem counterintuitive, since we would like to think that more pressure means more velocity. Referring to the glottis (space between the vocal folds) as analogous to a "highway", and as the molecules of air analogous to a car allows for a better understanding of this concept. If all of the lanes except for one are blocked off, then the cars will move much slower. Once they pass the blockage, the cars will go at a higher velocity. In singing, the greater the distance reached by the air molecules represents a higher note. The velocity is the rate of vibrations of the vocal folds and thus the pressure decreases.      
     
 Figure 3    
@@ -61,24 +61,24 @@ _Note_. From _Bernoulli Equation_, by R. Nave, c. n.d., Hyperphysics (http://hyp
 
 
 # References
-#### 1. Boston Lyric Opera. (n.d.). _The Science and Art of Opera_. Issuu. Retrieved October 29, 2022, from https://issuu.com/bostonlyricopera/docs/giulio_cesare_r3_page/s/10637295   
+* Boston Lyric Opera. (n.d.). _The Science and Art of Opera_. Issuu. Retrieved October 29, 2022, from https://issuu.com/bostonlyricopera/docs/giulio_cesare_r3_page/s/10637295   
+    
+* Findlay, Lesley. (n.d.). _The Method: Venturi Effect_. Vocal Technique. Retrieved October 30, 2022, from http://www.vocaltechnique.ca/venturi.htm
 
-#### 2. Kodavatiganti, Mallika. (2021, January 12). _Introduction to the Baroque Period of Classical Music_. Art Sphere Inc. https://artsphere.org/blog/introduction-to-the-baroque-period-of-classical-music/#:~:text=The%20Baroque%20period%20was%20so,explore%20music%20outside%20of%20religion.    
+* Kodavatiganti, Mallika. (2021, January 12). _Introduction to the Baroque Period of Classical Music_. Art Sphere Inc. https://artsphere.org/blog/introduction-to-the-baroque-period-of-classical-music/#:~:text=The%20Baroque%20period%20was%20so,explore%20music%20outside%20of%20religion.    
 
-#### 3. _Music and Maths: Relationship_. (2021, June 5). Voxpop. Retrieved October 28, 2022, from https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall    
+* _Music and Maths: Relationship_. (2021, June 5). Voxpop. Retrieved October 28, 2022, from https://www.voxpopmusicinstitute.org/post/choosing-the-right-lighting-fixtures-for-your-concert-hall    
 
-#### 4. Music of the Baroque. (n.d.). _What is Baroque Music_. https://www.baroque.org/baroque/whatis#top    
+* Music of the Baroque. (n.d.). _What is Baroque Music_. https://www.baroque.org/baroque/whatis#top    
 
-#### 5. O'Conner, JJ and Robertson EF. (September 1998). _Daniel Bernoulli_. MacTutor. https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/    
+* O'Conner, JJ and Robertson EF. (September 1998). _Daniel Bernoulli_. MacTutor. https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/    
 
-#### 6. Opera North. (n.d.). _A Brief History of Opera_. (https://www.operanorth.co.uk/explore-opera/a-brief-history-of-opera/#:~:text=and%20instrumental%20music.-,The%20first%20opera,the%20Duke%20of%20Mantua%27s%20court    
+* Opera North. (n.d.). _A Brief History of Opera_. (https://www.operanorth.co.uk/explore-opera/a-brief-history-of-opera/#:~:text=and%20instrumental%20music.-,The%20first%20opera,the%20Duke%20of%20Mantua%27s%20court    
 
-#### 7. San Francisco Opera. (n.d.). _A Short Guide to Opera Voices_. https://www.sfopera.com/learn/about-opera/a-short-guide-to-opera-voices/    
+* San Francisco Opera. (n.d.). _A Short Guide to Opera Voices_. https://www.sfopera.com/learn/about-opera/a-short-guide-to-opera-voices/    
 
-#### 8. The Atlanta Opera. (n.d.). _Opera 101_. https://www.atlantaopera.org/opera101/    
-
-#### 9. The Method: Venturi Effect. (n.d.). Vocal Technique. Retrieved October 30, 2022, from http://www.vocaltechnique.ca/venturi.htm    
-
-#### 10. UCL Division of Psychology and Language Sciences. (January 2018). _Voice_. PALS1004 Introduction to Speech Science. https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.
+* The Atlanta Opera. (n.d.). _Opera 101_. https://www.atlantaopera.org/opera101/    
+    
+* UCL Division of Psychology and Language Sciences. (January 2018). _Voice_. PALS1004 Introduction to Speech Science. https://www.phon.ucl.ac.uk/courses/spsci/iss/week4.php#:~:text=Phonation%20Cycle,-In%20the%20normal&text=Air%20from%20the%20lungs%20forces,inside%20a%20constricted%20fluid%20flow.
 
  
