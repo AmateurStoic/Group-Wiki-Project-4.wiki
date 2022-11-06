@@ -1,6 +1,6 @@
 **Figure 1**
 
-_A Baroque era musical ensemble_
+_A Baroque era musical ensemble_.
 
 ![the-concert-oil-on-canvas-nicolas-tournier](https://user-images.githubusercontent.com/114944545/197197883-c1178245-3407-4353-a04c-74329d966c16.jpg)
 
