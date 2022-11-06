@@ -20,7 +20,7 @@ _The difference in harmonics and pitch shown by the change in frequency and wave
 
 ![](https://i.stack.imgur.com/pA0iS.jpg)
 
-_Note._ By Pi (https://physics.stackexchange.com/questions/111780/why-do-harmonics-occur-when-you-pluck-a-string)
+_Note._ By Pi (http://www.embedded.com/design/real-world-applications/4428811/2/Building-an-electronic-guitar-digital-sound-synthesizer-using-a-programmable-SoC)
 
 
 ## What is a scale?
