@@ -12,7 +12,7 @@ Just intonation, also referred to as pure intonation, is the tuning of an interv
 ### 5-limit
 The frequencies in 5-limit are obtained by multiplying the frequency of a base note by the integer power of 2, 3, or 5. For example, $2^(-3) * 3^1 * 5^1 =$ $15\over8$.  
 **Figure 2**  
-_5-limit intervals _ 
+_5-limit intervals_  
 ![](https://www.geogebra.org/resource/F2AwcHKr/nUXk51tqa5D2GT81/material-F2AwcHKr.png)  
 _Note._ A Lattice of Just Notes based on "5-limit" Just Intervals (https://www.geogebra.org/m/hPzeU5uN)
 
