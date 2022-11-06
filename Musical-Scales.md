@@ -4,7 +4,7 @@ _Sheet music written by Johann Sebastian Bach._
 
 ![](https://andrewlawrenceking.files.wordpress.com/2020/06/anna-magdalena-bach-minuet.png)
 
-_Note._ _Menuet_ c. 1725, Andrew Lawrence-King (https://andrewlawrenceking.com/2020/06/02/vraie-mouvement-introduction-to-french-baroque-dance-music/)
+_Note._ _Menuet_ c. 1725, from _Vrai mouvement – Introduction to French Baroque dance-music_, 2020, Andrew Lawrence-King (https://andrewlawrenceking.com/2020/06/02/vraie-mouvement-introduction-to-french-baroque-dance-music/)
  
 
 
@@ -87,7 +87,7 @@ _A portrait of Johann Sebastian Bach_.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg)
 
-_Note_. _Johann Sebastian Bach_ by Elias Gottlob Haussmann, 1748, From _Bach as mathemmatician_, 2021, D. Bailey (https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg)
+_Note_. _Johann Sebastian Bach_ by Elias Gottlob Haussmann, 1748, from _Bach as mathemmatician_, 2021, D. Bailey (https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg)
 
 The major and minor (diatonic) scales used today were perfected during the Baroque era (~1600 – 1750 CE). The myriad of developments in mathematics during the same time were intertwined with musical composition. (Vox-Pop, 2021) An example is the mathematical correlation between notes and pitch. As demonstrated above, octaves are “separated by a factor of two”. The fifth interval of an octave has the ratio 3/2. The half-step progressions “separated in ratio by the twelfth root of two” – 1.059463 – comprise the [“tempered” music scale](http://hyperphysics.gsu.edu/hbase/Music/et.html) of Baroque music. (Bailey, 2021) Composers like Bach made copious use of major and minor tonality, and “tone-semitone” formulas facilitated the creation of pieces such as [_The Well-Tempered Clavier_](https://www.youtube.com/watch?v=1osi_pQcUdM) in 1722. In it, Bach used all 24 major and minor keys. (Vox-Pop, 2021) 
 
