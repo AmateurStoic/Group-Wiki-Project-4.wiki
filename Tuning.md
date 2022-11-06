@@ -35,7 +35,7 @@ Equal temperament tuning is used to create an equal sounding tone throughout its
 The most widely used form of equal temperament is the twelve-tone(12-TET). This is created through the division of an octave into 12 parts, all equal on a logarithmic scale. This has a ratio equal to the 12th root of 2*( $\sqrt[12]{2}$ ≈ 1.05946).  
 
 **Figure 4**  
-_Changes in Frequency of Twelve-Tone _ 
+_Changes in Frequency of Twelve-Tone_  
 ![](http://codehop.com/wp-content/uploads/2010/09/freq_chart.gif)  
 _Note._ Four ways for doing Twelve-tone Equal Temperament (http://codehop.com/four-ways-for-doing-twelve-tone-equal-temperament/)
 
@@ -43,7 +43,7 @@ _Note._ Four ways for doing Twelve-tone Equal Temperament (http://codehop.com/fo
 [Harmonic](https://www.techtarget.com/whatis/definition/harmonic) tuning is based on using octaves to achieve desirable tones between tones, on a scale that is 2:1. For instance, say that you have a frequency of A, which is two times the frequency of B, then we would say that A is an octave above B. Other notes that would be considered "in tune" are found by applying a simple frequency relationship. These simple relationships are formed by creating a constant ratio between the frequencies, and create what is called a "harmonic series". The frequency of any particular note is of less importance than the relative frequency difference between each successive note in a series; the interval.
 For example, the perfect fifth has an interval ratio of 3:2. Take the note A, 440Hz. The next note in the series would be E, at 660Hz([1](https://github.com/AmateurStoic/Group-Wiki-Project-4/wiki/Tuning/1-62-tuning-system-nd-retrieved-october-21-2022-from)).  
 **Figure 5**  
-_Harmonic Series on C _ 
+_Harmonic Series on C_  
 ![](http://www.early-music.info/octaves_tuning/tuning/HarmonicSeriesC.gif)  
 _Note._ Harmonic Series on C (http://www.early-music.info/octaves_tuning/tuning/tuning.htm)
 
