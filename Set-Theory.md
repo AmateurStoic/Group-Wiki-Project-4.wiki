@@ -1,4 +1,4 @@
-**Figure 4**
+**Figure 1**
  
 ![](https://cdn.britannica.com/29/129929-004-45A7A5DD/Georg-Cantor.jpg)
 
@@ -16,7 +16,7 @@ While set theory was discovered in the 19th century, music theory has been aroun
 ### Transposition
 Transposition is the act of changing the pitches of a musical work, but not altering the relationship between pitches or notes. An example of this is when we hum a song we are listening to. Often, we will hum in a different key the original song is in. 
 
-**Figure 5**
+**Figure 2**
 
 ![](https://www.earmaster.com/images/book/m10668/transp3b.png)
 
@@ -25,7 +25,7 @@ _Note._ Transposition (https://www.earmaster.com/music-theory-online/ch06/chapte
 ### Inversion 
 Inversion is the rearrangement of the top-to-bottom elements in an interval, a chord, a melody, or a group of contrapuntal lines of music. The purpose of inversion in music is to utilize creating a melodic bass line or to modulate to a new key. 
 
-**Figure 6**
+**Figure 3**
 
 ![](https://musictheory.pugetsound.edu/mt21c/images/unit2/motive-inversion-example-invention1.svg)
 
