@@ -29,7 +29,7 @@ Inversion is the rearrangement of the top-to-bottom elements in an interval, a c
 
 ![](https://musictheory.pugetsound.edu/mt21c/images/unit2/motive-inversion-example-invention1.svg)
 
-_Note._ Inversion, Melodic inversion in Invention No. 1 in C Major by J.S. Bach (https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html)
+_Note._ Inversion, Melodic inversion in Invention No. 1 in C Major by J.S. Bach (https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html). Copyright by Robert Hutchinson 2022
 
 #  The Relation of Set Theory between Mathematics and Music
 We can relate music theory to math set theory by classifying the sets. These sets in music can be almost anything with the same characteristics. A group of notes that make a melody is considered to be a set. Just like how melodies are a set, inversion and transposition can also be considered sets because they are related by the same characteristic with being an inverse or a transposition of the original musical work. 
