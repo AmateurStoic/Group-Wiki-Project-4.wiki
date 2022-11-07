@@ -11,7 +11,7 @@ Music would not be possible if it were not for the instruments from which the so
 
  In India, the [Sitar](https://learn.podium.school/music/sitar-instrument/) is a stringed instrument consisting of 18 to 21 strings. Its complex shape and unique tone set it apart from other stringed instruments such as the guitar (Podium School, 2022) . The [Teponaztli](https://www.metmuseum.org/art/collection/search/312583) spit drum of Central Mexico was used by the [Aztec](https://www.worldhistory.org/Aztec_Civilization/) civilization for dances and rituals, and even helped with communicating during war (Metmuseum,2022). There are thousands of instruments found today, and a commonality that all instruments share is the reliance on the principles of mathematics.
 ## Classification of Instruments
- All instruments can be classified into four categories: [Idiophones, Membranophones, Chordophones, and Aerophones](https://www.goshen.edu/academics/music/mary-k-oyer-african-music-archive/instrument-classification/). The difference between the four categories is the method of vibration being utilized within or by the instrument.
+ All instruments can be classified into four categories: [Idiophones, Membranophones, Chordophones, and Aerophones](https://www.goshen.edu/academics/music/mary-k-oyer-african-music-archive/instrument-classification/). The difference between the four categories is the method of vibration being utilized within or by the instrument (goshen,2016).
 ### Idiophones
 Idiophones are instruments in which vibration of the entire instrument gives its sound. Examples of this category are the cymbals, the triangle, and maracas. 
 ### Membranophones
@@ -40,7 +40,9 @@ There is no question that the harp is an intricate instrument that must be caref
 Using only one string type will result in a shorter octave range, severely limiting the notes that can be played on the instrument. This was the case in earlier designs of the harp during the 17th century. Modifications have since improved the range of the harp, the most notable is the addition of [pedals](https://promusicvault.com/pedals-on-harp/) to the harp which can change the pitch of the string. Other modifications include the usage of new string materials of varying lengths and diameters. The use of engineering, physics, and most importantly, mathematics, has allowed for the development and improvement of this ancient instrument. 
  
 ## References
-Drum (Teponaztli) 15th–16th century. Metmuseum.org. (n.d.). Retrieved October 30, 2022, from https://www.metmuseum.org/art/collection/search/312583 
+Drum (Teponaztli) 15th–16th century. Metmuseum.org. (n.d.). Retrieved October 30, 2022, from https://www.metmuseum.org/art/collection/search/312583
+
+Instrument classification. Academics. (2016, May 10). Retrieved November 2, 2022, from https://www.goshen.edu/academics/music/mary-k-oyer-african-music-archive/instrument-classification/  
 
 History of the harp - harp history: Harp. Harp.com. (2019, February 25). Retrieved October 31, 2022, from https://www.harp.com/history-of-the-harp/
 
