@@ -1,4 +1,4 @@
-**Figure 7**
+**Figure 1**
 
 _The Music Lesson_
 
@@ -29,9 +29,14 @@ Perhaps the most recognized instruments of the 17th century were string instrume
 ### Mathematics of the Harp
 Mathematically, the frequency of a vibrating string is given by Mersenne's Laws, which help to explain the construction and operation of string instruments. While two string instruments may play the same note, their tones or harmonies will be different. The frequency of the note played is a result of the vibrations of the string when plucked. Frequency is a function of a string's length and tension, as well as its diameter and density. The frequency is directly proportional to the tension of the string, and inversely proportional to the diameter, density, and length of the string. 
 Numerically, Mersenne's Law reads that 
-$$\1/(2L)sqrt{T/M} 
+
+$$\ f=({1/2L})\sqrt{T/M}$$
+Where f is the frequency, L is the length of the string, M is the mass, and T is the tension. The relationship between frequency, mass and length are inversely proportional while the relation between frequency and tension are directly proportional. Mersenne's Law explains why string instruments have different pitches and ranges, and it begins with the length of the strings. Instruments such as the cello and bass are able to produce notes of lower frequency, giving rise to its unique sound. The strings on these instruments are substantially longer, requiring the musician to play the instrument standing as is the case with the bass. Instruments of shorter string length such as the violin is capable of producing sounds much higher in frequency than the bass. When tuning an instrument, the tension is either increased or decreased. If the tension is increased, the frequency is also increased. The harp's unique shape allows for a large range of notes to be played; however, it utilizes strings of different types to further push the range it can produce. 
+Typical string types for the harp include nylon, gut. and metal wire strings. The difference in mass and diameter of these string types will have an impact on the frequency and pitch of the instrument. It is common for string types to be used in combination with others. For the harp, we see strings of greater mass and longer length in order to produce notes of lower frequency, meanwhile strings of smaller diameter and mass are shortened to produce notes of higher frequency. 
+There is no question that the harp is an intricate instrument that must be carefully constructed and maintained. It's range of frequency makes it a complex but beautiful instrument, with its unique shape adding to its attraction. 
+
 ### Modifications since the 17th century
-Using only one string type will result in a shorter octave range, severely limiting the notes that can be played on the instrument. This was the case in earlier designs of the harp during the 17th century. Modifications have since improved the range of the harp, the most notable is the addition of pedals to the harp which can change the pitch of the string. Other modifications include the usage of new string materials
+Using only one string type will result in a shorter octave range, severely limiting the notes that can be played on the instrument. This was the case in earlier designs of the harp during the 17th century. Modifications have since improved the range of the harp, the most notable is the addition of [pedals](https://promusicvault.com/pedals-on-harp/) to the harp which can change the pitch of the string. Other modifications include the usage of new string materials of varying lengths and diameters. The use of engineering, physics, and most importantly, mathematics, has allowed for the development and improvement of this ancient instrument. 
  
 ## References
 The Physics of Music and Musical Instruments. Docslib. (n.d.). Retrieved October 21, 2022, from https://docslib.org/doc/4670468/the-physics-of-music-and-musical-instruments#pf1b  
