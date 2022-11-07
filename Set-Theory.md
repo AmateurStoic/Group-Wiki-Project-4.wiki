@@ -37,8 +37,8 @@ We can relate music theory to math set theory by classifying the sets. These set
 Certain types of notes, keys, and tones can make different genres of music such as jazz or country. Rock music for instance uses 12 notes of A through G with additional modifications including sharps and flats. These notes can be duplicated either in higher or lower registers using the same names. Popular music can use any sets of scales in major or minor of a note. The popular song Viva la Vida by Coldplay uses F-major -> G-major -> C-major -> A-minor in their song.
 
 # References
-1. Ferreirós, J. (2020, June 18). The Early Development of Set Theory. Stanford Encyclopedia of Philosophy. Retrieved October 31, 2022, from https://plato.stanford.edu/entries/settheory-early/ 
-2. Bagaria, J. (2019, February 12). Set Theory. Stanford Encyclopedia of Philosophy. Retrieved October 31, 2022, from https://plato.stanford.edu/entries/set-theory/ 
+Bagaria, J. (2019, February 12). Set Theory. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/set-theory/ 
+
 3. Chopra, S. (2012, March 6). Inversion. Britannica. Retrieved October 31, 2022, from https://www.britannica.com/art/inversion-music 
 4. Huber, J., &amp; Schwannecke, L. (2018). Transpose. GW Law Blogs: Music Copyright Infringement Resource. Retrieved October 31, 2022, from https://blogs.law.gwu.edu/mcir/2018/12/20/transpose/ 
 5. Kulma, D. (n.d.). Harmony in Rock and Popular Music. David Kulma. Retrieved October 31, 2022, from https://davidkulma.com/musictheory/rockpopharmony 
