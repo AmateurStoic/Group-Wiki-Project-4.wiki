@@ -2,7 +2,7 @@
  
 ![](https://cdn.britannica.com/29/129929-004-45A7A5DD/Georg-Cantor.jpg)
 
-_Note._ Photo of Georg Cantor. Photo by courtesy of Martin-Luther-Universität Halle-Wittenberg (https://www.britannica.com/biography/Georg-Ferdinand-Ludwig-Philipp-Cantor/images-videos)
+_Note._ Photo of Georg Cantor. Photo by courtesy of Martin-Luther-Universität Halle-Wittenberg (https://www.britannica.com/biography/Georg-Ferdinand-Ludwig-Philipp-Cantor/images-videos). Copyright 2022 by Britannica.
 
 ## Set Theory in Mathematics
 Set theory was first discovered in Mathematics during the 1800s, more specifically in-between the years of 1873 to 1897 by mainly the works of Georg Cantor and Richard Dedekind.
@@ -20,7 +20,7 @@ Transposition is the act of changing the pitches of a musical work, but not alte
 
 ![](https://www.earmaster.com/images/book/m10668/transp3b.png)
 
-_Note._ Transposition (https://www.earmaster.com/music-theory-online/ch06/chapter-6-4.html)
+_Note._ Transposition (https://www.earmaster.com/music-theory-online/ch06/chapter-6-4.html). Copyright 2022 by EarMaster.
 
 ### Inversion 
 Inversion is the rearrangement of the top-to-bottom elements in an interval, a chord, a melody, or a group of contrapuntal lines of music. The purpose of inversion in music is to utilize creating a melodic bass line or to modulate to a new key. 
