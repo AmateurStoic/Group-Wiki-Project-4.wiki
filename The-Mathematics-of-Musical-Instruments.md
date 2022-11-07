@@ -1,6 +1,6 @@
 **Figure 1**
 
-_The Music Lesson_
+_The Music Lesson by Michel Garnier_
 
 ![](https://imgc.artprintimages.com/img/print/the-music-lesson-1788_u-l-o6fdg0.jpg?p=0)
 
