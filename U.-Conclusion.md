@@ -12,5 +12,5 @@ From 1600 to 1800 CE, evolution in European thinking burgeoned. In philosophy, [
 
 Music Theory Academy. (n.d.). Baroque music. In Musictheoryacademy.com music theory resource. Retrieved November 6,2022, from https://www.musictheoryacademy.com/periods-of-music/baroque-music/
 
-White, M. https://www.bl.uk/restoration-18th-century-literature/articles/the-enlightenment
+White, M. (n.d.). The enlightenment. In _British Library encyclopedia_. Retrieved November 6, 2022, from https://www.bl.uk/restoration-18th-century-literature/articles/the-enlightenment
 
