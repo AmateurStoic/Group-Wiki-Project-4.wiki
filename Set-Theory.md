@@ -14,7 +14,7 @@ Set theory is mainly about collections which are called sets. The objects within
 While set theory was discovered in the 19th century, music theory has been around as early as notorious mathematician Pythagoras, who looked at the science behind music and the beginnings of scales, in 600 BC. To take this even further, is to discuss transposition and inversion in music.
 
 ### Transposition
-Transposition is the act of changing the pitches of a musical work, but not altering the relationship between pitches or notes. An example of this is when we hum a song we are listening to. Often, we will hum in a different key the original song is in. 
+Transposition is the act of changing the pitches of a musical work, but not altering the relationship between pitches or notes (Huber 2018). An example of this is when we hum a song we are listening to. Often, we will hum in a different key the original song is in. 
 
 **Figure 2**
 
@@ -23,7 +23,7 @@ Transposition is the act of changing the pitches of a musical work, but not alte
 _Note._ Transposition (https://www.earmaster.com/music-theory-online/ch06/chapter-6-4.html). Copyright 2022 by EarMaster.
 
 ### Inversion 
-Inversion is the rearrangement of the top-to-bottom elements in an interval, a chord, a melody, or a group of contrapuntal lines of music. The purpose of inversion in music is to utilize creating a melodic bass line or to modulate to a new key. 
+Inversion is the rearrangement of the top-to-bottom elements in an interval, a chord, a melody, or a group of contrapuntal lines of music (Chopra 2012). The purpose of inversion in music is to utilize creating a melodic bass line or to modulate to a new key. 
 
 **Figure 3**
 
@@ -44,7 +44,7 @@ Chopra, S. (2012, March 6). Inversion. Britannica. https://www.britannica.com/ar
 
 Ferreirós, J. (2020, June 18). The Early Development of Set Theory. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/settheory-early/
 
-Huber, J., &amp; Schwannecke, L. (2018). Transpose. GW Law Blogs: Music Copyright Infringement Resource. https://blogs.law.gwu.edu/mcir/2018/12/20/transpose/ 
+Huber, J.; Schwannecke, L. (2018). Transpose. GW Law Blogs: Music Copyright Infringement Resource. https://blogs.law.gwu.edu/mcir/2018/12/20/transpose/ 
 
 Kulma, D. (n.d.). Harmony in Rock and Popular Music. David Kulma. https://davidkulma.com/musictheory/rockpopharmony 
 
